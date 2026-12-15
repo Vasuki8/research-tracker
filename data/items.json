@@ -12,6 +12,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "462f1e4d8f268e0a",
+  "title": "Weekly Market Recap, 14 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/edward-jones-weekly-market-recap/",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "2860d672ba406c21",
   "title": "WPI inflation eased to 11.9% in November 2026, led by core items; expected to average at ~10% in FY2027",
   "publisher": "ICRA",
@@ -43,6 +55,30 @@
   "category": "us",
   "source": "blackrock-weekly",
   "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "1c3763b5587d14b2",
+  "title": "Recession Risks from the AI Investment Boom",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/notes-on-the-week-ahead/recession-risks-from-the-ai-investment-boom/",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "309ac869ce4cf917",
+  "title": "Ongoing Developments in Financial Services Regulation in the EU and UK – Part III",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/ongoing-developments-in-financial-services-regulation-in-the-eu-and-uk-part-iii",
   "date": "2026-12-14",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -84,6 +120,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "04c0c47582bfd7b9",
+  "title": "Economic Update, 14 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/economic-update/",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "fa7e387e02c81b28",
   "title": "CPI inflation expectedly firmed to 6.2% in November 2026; likely to inch up further in December, led by F&B segment",
   "publisher": "ICRA",
@@ -103,6 +151,18 @@
   "category": "us",
   "source": "fip-richmond",
   "url": "https://fedinprint.org/item/r00001/104209",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "1d6e4a635e467b6e",
+  "title": "The great $25 Preferred repricing: Time to step in?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/fixed-income/fixed-income-perspectives/the-great-25-preferred-repricing-time-to-step-in/",
   "date": "2026-12-11",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -139,6 +199,54 @@
   "category": "india",
   "source": "rbi-speeches",
   "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1597",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b447f0e986c5854d",
+  "title": "Principles of Investing in Real Estate",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-alternatives/principles-of-investing-in-real-estate/",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "17c30dc6c44d6569",
+  "title": "Principles of Investing in Private Equity",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-alternatives/principles-of-investing-in-private-equity/",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b8ef9c196e3aec97",
+  "title": "Principles of Investing in Private Credit",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-alternatives/principles-of-investing-in-private-credit/",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f2d675431b993aa0",
+  "title": "Principles of Investing in Infrastructure",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-alternatives/principles-of-investing-in-infrastructure/",
   "date": "2026-12-11",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -252,6 +360,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c9e998303aeedd3b",
+  "title": "Are supply chains still a problem for U.S. companies?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/are-supply-chains-still-a-problem-for-us-companies-ukbztidrnb/",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "1042a866fb202613",
   "title": "A Hawkish Fed Meets a Peaking Economy?",
   "publisher": "PIMCO",
@@ -300,6 +420,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "4b659406a856b9b7",
+  "title": "State government borrowings in fy27 10 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-12/state-government-borrowings-in-fy27-10-08.pdf",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b16619cd8ea6a525",
+  "title": "Rbi general purpose bonds for banks 10 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-12/rbi-general-purpose-bonds-for-banks-10-08.pdf",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "e120d7ae4bbc5cb6",
   "title": "New England’s Hospital Sector: Slow Employment Growth and Slim Operating Margins",
   "publisher": "Federal Reserve Bank of Boston",
@@ -324,6 +468,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "a5d414cd7602a65f",
+  "title": "Kotak Securities stock recommendations, 10 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00172_10_12_2026_7e30bddd46.pdf",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "e2ef7547984a3aa5",
+  "title": "E94: Healthcare — GLP-1s, Politics, and AI",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/e94-healthcare-glp-1s-politics-and-ai",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "30b086e9504964ec",
   "title": "Consumer Checkpoint: Jingle all the way",
   "publisher": "Bank of America",
@@ -331,6 +499,18 @@
   "category": "us",
   "source": "bofa-institute",
   "url": "https://institute.bankofamerica.com/economic-insights/consumer-checkpoint-december-2026.html",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d972323297316b66",
+  "title": "Biopharma Leads, Medtech Waits: Takeaways from the Citi 2026 Global Healthcare Conference",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/biopharma-leads-medtech-waits-takeaways-from-the-citi-2026-global-healthcare-conference",
   "date": "2026-12-10",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -344,6 +524,30 @@
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7248",
   "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "c19b92e9c597037f",
+  "title": "Will the Fed continue raising rates in 2027?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/will-the-fed-continue-raising-rates-in-2027/",
+  "date": "2026-12-09",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "af93e2b56ac7fe94",
+  "title": "The Real-Time Revolution",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/real-time-revolution-payments-sub-saharan-africa",
+  "date": "2026-12-09",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -372,6 +576,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "4f55f4b92ad94d72",
+  "title": "Kotak Securities stock recommendations, 09 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00171_09_12_2026_b47bf6d159.pdf",
+  "date": "2026-12-09",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "a9cfc8b58c5b44cd",
   "title": "Healthy order book to drive 9-11% revenue growth in FY2027; momentum expected to continue in FY2028",
   "publisher": "ICRA",
@@ -379,6 +595,18 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7246",
+  "date": "2026-12-09",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "7b2f289bf12da5e4",
+  "title": "FOMC Statement: December 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-december-2026/",
   "date": "2026-12-09",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -444,6 +672,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "9715fe1a384a0127",
+  "title": "Price picture 8dec2026 08 09",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-12/price-picture-8dec2026-08-09.pdf",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "3e7cfae6d95b7ace",
   "title": "North Texas high school students hit a high note with research on the economics of Christmas music",
   "publisher": "Federal Reserve Bank of Dallas",
@@ -452,6 +692,54 @@
   "source": "fip-dallas",
   "url": "https://fedinprint.org/item/d00034/104219",
   "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "3d8f80732078c406",
+  "title": "Markets Edition: European Road Ahead 2027—Shifting Gears, Staying on Course",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/markets-edition-european-road-ahead-2027-shifting-gears-staying-on-course",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "5979cf3fad545817",
+  "title": "Kotak Securities stock recommendations, 08 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00170_08_12_2026_c0e8e06614.pdf",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "bf5e52a358950e09",
+  "title": "AI Is Reshaping Developed-Market Credit. Emerging Market Debt Is a Different Trade",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/fixed-income/fixed-income-perspectives/ai-is-reshaping-developed-market-credit-emerging-market-debt-is-a-different-trade/",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "a4d955ddef53d403",
+  "title": "The Fed Meeting and the Implications of a Too-Hawkish Tilt",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/notes-on-the-week-ahead/the-fed-meeting-and-the-implications-of-a-too-hawkish-tilt/",
+  "date": "2026-12-07",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -504,6 +792,42 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c63e79ed74af8f69",
+  "title": "Kotak Securities stock recommendations, 07 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00169_07_12_2026_17e6a0be4f.pdf",
+  "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "0e4f658885b559e7",
+  "title": "Citi Mexico Expectations Survey (December 7, 2026)",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-expectations-survey-december-7-2026",
+  "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "a8b595be2fae8f46",
+  "title": "Citi Commercial Bank Global Business Sentiment Report",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-commercial-bank-2026-global-business-sentiment-report",
+  "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "d2a7f2be30986bfe",
   "title": "Charting the Year Ahead: Investment Ideas for 2027",
   "publisher": "PIMCO",
@@ -511,6 +835,18 @@
   "category": "us",
   "source": "pimco-insights",
   "url": "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+  "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d97612734722d174",
+  "title": "Alternative Investments Outlook 2027",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/alternatives/alternatives-outlook/",
   "date": "2026-12-07",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -540,6 +876,66 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "edd9be0b7af06ced",
+  "title": "Urban Consumer Confidence Survey",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "696c76438bbcd2c7",
+  "title": "Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "cedbd1c7a11da479",
+  "title": "Rural Consumer Confidence Survey",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24134",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "dd363d3d62d0e532",
+  "title": "RBI MPC Policy: 50 BPS RATE HIKE GUIDES MARKET IDIOSYNCRASIES WITH G-SEC YIELDS TURNING RATE AGNOSTIC",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/09122026_Ecowrap_20261204.pdf/2943de71-c296-5992-9ccd-598c19bd4cbe",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "88338086160fba10",
+  "title": "Households’ Inflation Expectations Survey",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24133",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "28c46e125880385d",
   "title": "Growth and profitability likely to recover slightly in FY2027; macroeconomic headwinds remain key monitorable",
   "publisher": "ICRA",
@@ -559,6 +955,18 @@
   "category": "us",
   "source": "vanguard-insights",
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/economic-transformation-real-risk.html",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "6d6355d0f7399523",
+  "title": "50 BPS RATE HIKE GUIDES MARKET IDIOSYNCRASIES WITH G-SEC YIELDS",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/08122026_Ecowrap_20261204.pdf/438c24f5-8834-cd25-a356-1799bf6b951f",
   "date": "2026-12-04",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -744,6 +1152,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d72e02a4af918be5",
+  "title": "Annual Report of Ombudsman Scheme, 2025-26",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24129",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "504c09dc90ac98e5",
   "title": "Weighted average SGS cut-off rises by 7 bps to 8.07%; spread between 10-year SGS and G-sec yield widens to 76 bps from 71 bps",
   "publisher": "ICRA",
@@ -792,6 +1212,54 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "05ef5285a7f4f6bd",
+  "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24128",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "609659247bdc9cee",
+  "title": "Monthly market outlook december 2026",
+  "publisher": "Motilal Oswal Mutual Fund",
+  "series": "Monthly Market Outlook",
+  "category": "india_mf",
+  "source": "motilal-mf-outlook",
+  "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-december-2026-by-prateek-agrawal",
+  "date": "2026-12-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ec73d3cb9825a26a",
+  "title": "Monthly economic buffet 2dec2026 02 16",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-economic-buffet-2dec2026-02-16.pdf",
+  "date": "2026-12-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "db879b785862421e",
+  "title": "Markets Edition: Crowded Out — Where Positioning Is Driving Cross-Asset Returns",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/markets-edition-crowded-out-where-positioning-is-driving-cross-asset-returns",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "f35678b56cc401a4",
   "title": "Leverage Beyond Risk: Reported Debt and the Issuance Premium",
   "publisher": "Federal Reserve Bank of New York",
@@ -799,6 +1267,18 @@
   "category": "us",
   "source": "fip-newyork",
   "url": "https://fedinprint.org/item/fednsr/104215",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2f28622cf9e0eb49",
+  "title": "Industry Perspectives Episode 10",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/industry-perspectives-episode-10",
   "date": "2026-12-01",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -837,6 +1317,18 @@
   "url": "https://fedinprint.org/item/fedbwp/104227/original",
   "date": "2026-12-01",
   "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "81e0cebe5c717e8c",
+  "title": "Bonds wrap 9dec2026 09 22",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bonds-wrap-9dec2026-09-22.pdf",
+  "date": "2026-12-01",
+  "date_precision": "month",
   "first_seen": "2026-12-15"
  },
  {
@@ -888,6 +1380,42 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "812114d23a49d75e",
+  "title": "Table 178: Numbers of Foreign Tourist Visits",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24314",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "88ceae3e32842b73",
+  "title": "Table 177: State-wise Exports",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24313",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "5376d5206943161f",
+  "title": "Notes on Tables",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24315",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "8855f14ea205b700",
   "title": "Monetary Policy During Technological Transformation",
   "publisher": "Federal Reserve Bank of St. Louis",
@@ -924,6 +1452,66 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "35b7e82edc6d5e68",
+  "title": "Citi México: cómo proteger tu empresa del fraude interno",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-protect-business-internal-fraud",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "6f78aaaa9f19b78a",
+  "title": "Citi México: SIM Swapping y robo de OTP, protege tu número y tus códigos",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-sim-swapping-otp-theft-protect-numbers-codes",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "c8e54fc47b5e207c",
+  "title": "BLOCKBUSTER QUARTER AS REAL GDP GREW BY 7.9% IN Q2",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/03122026_Ecowrap_20261130.pdf/3e791dc8-76d4-7bf3-6163-cecdcb3eb215",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "dcaff9f6bf3dc860",
+  "title": "Prelude to MPC Meeting: December 2-4, 2026: RBI likely to raise rates by 50 bps in December policy",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/30112026_Pre_Monetary_Policy_Dec26_SBI+Research.pdf/d29748f8-631f-dc4a-c95c-9dc9f3ad0ff2",
+  "date": "2026-11-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "7e3b5547b1903d83",
+  "title": "Oil primer for india 27 06",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-11/oil-primer-for-india-27-06.pdf",
+  "date": "2026-11-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "547354a4c1887e4c",
   "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -",
   "publisher": "Reserve Bank of India",
@@ -931,6 +1519,18 @@
   "category": "india",
   "source": "rbi-speeches",
   "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593",
+  "date": "2026-11-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "e434e758a6c4f03f",
+  "title": "Industry Perspectives Episode 9",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/industry-perspectives-episode-9",
   "date": "2026-11-27",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -944,6 +1544,18 @@
   "source": "vanguard-insights",
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/focus-long-term-market-results.html",
   "date": "2026-11-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "9668ee90f6318820",
+  "title": "Corporate results q2fy27 nov 2026 26 32",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-11/corporate-results-q2fy27-nov-2026-26-32.pdf",
+  "date": "2026-11-26",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -967,6 +1579,30 @@
   "category": "us",
   "source": "stlfed-on-the-economy",
   "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/consumer-confidence-ability-predict-spending",
+  "date": "2026-11-25",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "3cfe8d5c91631a98",
+  "title": "Navigating the T+1 Landscape: T+1 Blindspots",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/navigating-the-t-1-landscape-podcast-episode-5",
+  "date": "2026-11-25",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "5d99275d2fc31c63",
+  "title": "Moving beyond net terms",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/beyond-net-terms-trade-finance",
   "date": "2026-11-25",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -1068,6 +1704,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c4194edd16a35477",
+  "title": "Markets Edition: Focus on Data Center Demand, Not Headwinds",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/markets-edition-focus-on-data-center-demand-not-headwinds",
+  "date": "2026-11-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "02c6b0c44f9ef75a",
   "title": "Market Power, Technological Change, and the Post-Pandemic Labor Share Decline",
   "publisher": "Federal Reserve Bank of Boston",
@@ -1111,6 +1759,18 @@
   "category": "india",
   "source": "rbi-speeches",
   "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1592",
+  "date": "2026-11-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "0a4e7e812e5a4807",
+  "title": "GLOBAL EQUITY AND BOND MARKETS ARE LOOKING INCREASINGLY JITTERY",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/25112026_Ecowrap_20261124.pdf/bfcc74b4-d0e8-5dc9-e12c-ee8451b60c47",
   "date": "2026-11-24",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -1356,21 +2016,8 @@
   "first_seen": "2026-12-15"
  },
  {
-  "id": "b4b082dd66d2de8d",
-  "title": "The credit market lens where to seek diversification from the ai investment theme",
-  "publisher": "PIMCO",
-  "series": "Insights",
-  "category": "us",
-  "source": "pimco-insights",
-  "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-where-to-seek-diversification-from-the-ai-investment-theme",
-  "date": "2026-11-20",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
- },
- {
   "id": "fbf633ac47c30ef8",
-  "title": "Team behind vanguard equity index funds",
+  "title": "The team behind Vanguard’s equity index funds",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -1378,8 +2025,31 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/team-behind-vanguard-equity-index-funds.html",
   "date": "2026-11-20",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b4b082dd66d2de8d",
+  "title": "The Credit Market Lens: Where to Seek Diversification From the AI Investment Theme",
+  "publisher": "PIMCO",
+  "series": "Insights",
+  "category": "us",
+  "source": "pimco-insights",
+  "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-where-to-seek-diversification-from-the-ai-investment-theme",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "3bebf37b7bb694ca",
+  "title": "The AI boom’s critical next phase",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/ai-booms-critical-next-phase.html",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "87a1c07916c0238d",
@@ -1430,6 +2100,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "f16dfbb67d43d3f2",
+  "title": "Industry Perspectives Episode 8",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/industry-perspectives-episode-8",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "b3585d90ac7f95d4",
   "title": "FEDS Note: When productivity booms, do interest rates rise?",
   "publisher": "Federal Reserve Board",
@@ -1466,6 +2148,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "95d6fe51a5d5274d",
+  "title": "Data Centers, Geopolitics and Energy Demand",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/data-centers-geopolitics-energy-demand-us",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "da9cc5ebd5f30535",
   "title": "Cook, The U.S. Economy in Global Context",
   "publisher": "Federal Reserve Board",
@@ -1473,6 +2167,18 @@
   "category": "us",
   "source": "fed-board-speeches",
   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "cfc864f5f1e5553f",
+  "title": "Citi Mexico Expectations Survey (November 20, 2026)",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-expectations-survey-november-20-2026",
   "date": "2026-11-20",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -1488,19 +2194,6 @@
   "date": "2026-11-20",
   "date_precision": "day",
   "first_seen": "2026-12-15"
- },
- {
-  "id": "3bebf37b7bb694ca",
-  "title": "Ai booms critical next phase",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/ai-booms-critical-next-phase.html",
-  "date": "2026-11-20",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
  },
  {
   "id": "063bfa0dabf70490",
@@ -1563,6 +2256,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "0bb3150e4afb2881",
+  "title": "E93: China’s Silver Economy: 77 and Learning Ballet",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/e93-chinas-silver-economy-77-and-learning-ballet",
+  "date": "2026-11-19",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "04c823ff562a512d",
   "title": "Cutting through the Noise: A Fresh Look at Trimmed Mean PCE Inflation",
   "publisher": "Federal Reserve Bank of Boston",
@@ -1583,6 +2288,18 @@
   "source": "bofa-institute",
   "url": "https://institute.bankofamerica.com/economic-insights/consumer-checkpoint-november-2026.html",
   "date": "2026-11-19",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "99629ef642493992",
+  "title": "U.S. Midterms: Implications for the Economy & Markets",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/us-midterms-implications-for-the-economy-markets",
+  "date": "2026-11-18",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -1647,17 +2364,16 @@
   "first_seen": "2026-12-15"
  },
  {
-  "id": "d2bc9fae0f4cecf8",
-  "title": "Policy roadmap for better retirement outcomes",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
+  "id": "00612fa2a4ed3f3e",
+  "title": "Industry Perspectives Episode 7",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
   "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/policy-roadmap-for-better-retirement-outcomes.html",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/industry-perspectives-episode-7",
   "date": "2026-11-18",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "5cf4adbe49f86729",
@@ -1696,6 +2412,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d2bc9fae0f4cecf8",
+  "title": "A policy roadmap for better retirement outcomes",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/policy-roadmap-for-better-retirement-outcomes.html",
+  "date": "2026-11-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "64aad33a1b6b741d",
   "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
   "publisher": "Federal Reserve Board",
@@ -1709,7 +2437,7 @@
  },
  {
   "id": "8e32e2dba8492789",
-  "title": "The credit market lens in a slower ai buildout who captures the scarcity premium",
+  "title": "The Credit Market Lens: In a Slower AI Buildout, Who Captures the Scarcity Premium?",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1717,8 +2445,7 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium",
   "date": "2026-11-17",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "4202e4ccf83486b6",
@@ -1728,6 +2455,18 @@
   "category": "us",
   "source": "fip-stlouis",
   "url": "https://fedinprint.org/item/fedlps/104077",
+  "date": "2026-11-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b1c32871d68010f2",
+  "title": "Markets Edition: Writing on the Wall(er): Fed Hawks Are Back in Town",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/markets-edition-writing-on-the-waller-fed-hawks-are-back-in-town",
   "date": "2026-11-17",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -1805,8 +2544,20 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "5bf7f29dfac1ef11",
+  "title": "The great wealth transfer: Not just for the rich",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-four.html",
+  "date": "2026-11-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "78d6b300f55120c2",
-  "title": "The credit market lens the other side of higher yields",
+  "title": "The Credit Market Lens: The Other Side of Higher Yields",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1814,12 +2565,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-the-other-side-of-higher-yields",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "9f84fba079bc2a47",
-  "title": "The credit market lens the ai split between us dollar and euro investment grade",
+  "title": "The Credit Market Lens: The AI Split Between U.S. Dollar and Euro Investment Grade",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1827,12 +2577,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-the-ai-split-between-us-dollar-and-euro-investment-grade",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "079b267de86de3ca",
-  "title": "The credit market lens one ai trade for now many trades later",
+  "title": "The Credit Market Lens: One AI Trade for Now, Many Trades Later",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1840,12 +2589,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-one-ai-trade-for-now-many-trades-later",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "47588b29b4c73555",
-  "title": "The credit market lens improved optics but unchanged economics in software loans",
+  "title": "The Credit Market Lens: Improved Optics But Unchanged Economics in Software Loans",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1853,12 +2601,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-improved-optics-but-unchanged-economics-in-software-loans",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "0529833dfa2afb4e",
-  "title": "The credit market lens hyperscalers are repricing not displacing so far",
+  "title": "The Credit Market Lens: Hyperscalers Are Repricing, Not Displacing (So Far)",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1866,12 +2613,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-hyperscalers-are-repricing-not-displacing-so-far",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "9873e527ae9ec67f",
-  "title": "The credit market lens ai capex and the limits of crowding out",
+  "title": "The Credit Market Lens: AI Capex and the Limits of Crowding Out",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1879,12 +2625,11 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-ai-capex-and-the-limits-of-crowding-out",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "4dab0674549902f3",
-  "title": "The credit market lens a higher bar for earnings season",
+  "title": "The Credit Market Lens: A Higher Bar for Earnings Season",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1892,8 +2637,7 @@
   "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-a-higher-bar-for-earnings-season",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "a27e2cf3876e8a61",
@@ -1933,7 +2677,7 @@
  },
  {
   "id": "a9459f612b21d949",
-  "title": "Salim ramji bloomberg masters business",
+  "title": "Salim Ramji on Bloomberg's Masters in Business",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -1941,12 +2685,11 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/salim-ramji-bloomberg-masters-business.html",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "a834fe01c22516a7",
-  "title": "Rupture and resilience",
+  "title": "Rupture and Resilience: 2026 Global Economic Outlook, Geopolitics, and Fixed Income Investment Strategy",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -1954,8 +2697,7 @@
   "url": "https://www.pimco.com/us/en/insights/rupture-and-resilience",
   "date": "2026-11-16",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "c614d2708e35d1ba",
@@ -1977,6 +2719,18 @@
   "category": "us",
   "source": "fip-philadelphia",
   "url": "https://fedinprint.org/item/fedpwp/104071/original",
+  "date": "2026-11-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "fd2d203571be6de7",
+  "title": "Global Trustee and Fiduciary Services Bite-Sized Issue 11, November 2026",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/global-trustee-and-fiduciary-services-bite-sized-issue-11-november-2026",
   "date": "2026-11-16",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -2006,6 +2760,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "ae3da02dd93212d9",
+  "title": "Chips, Permits and People: What Citi's TMT Leadership Summit Revealed About the AI Buildout",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/chips-permits-people-what-pebble-beach-revealed-about-ai-buildout",
+  "date": "2026-11-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "e3e3c24120f39e17",
   "title": "Can Workers Predict Job Finding and Job Loss?",
   "publisher": "Federal Reserve Bank of New York",
@@ -2016,19 +2782,6 @@
   "date": "2026-11-16",
   "date_precision": "day",
   "first_seen": "2026-12-15"
- },
- {
-  "id": "5bf7f29dfac1ef11",
-  "title": "Better vantage season three episode four",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-four.html",
-  "date": "2026-11-16",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
  },
  {
   "id": "52ffae40888153ea",
@@ -2104,7 +2857,7 @@
  },
  {
   "id": "14b728be963adef2",
-  "title": "Calculating the active advantage in fixed income",
+  "title": "Calculating the Active Advantage in Fixed Income",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -2112,12 +2865,11 @@
   "url": "https://www.pimco.com/us/en/insights/calculating-the-active-advantage-in-fixed-income",
   "date": "2026-11-13",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "db114e3d5219359f",
-  "title": "Better vantage season three episode one",
+  "title": "AI, the future of work and what it means for investors",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -2125,8 +2877,19 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-one.html",
   "date": "2026-11-13",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "3495a0b320f63705",
+  "title": "WHEN FACTS CHANGE, I CHANGE MY MIND",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/25112026_Ecowrap_20261112.pdf/0fafe8bb-e158-3d04-f3fa-55bac52af433",
+  "date": "2026-11-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "831fd46d4555e314",
@@ -2148,6 +2911,30 @@
   "category": "us",
   "source": "fip-richmond",
   "url": "https://fedinprint.org/item/fedreb/104052",
+  "date": "2026-11-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "16a5bd8af356874e",
+  "title": "Industry Perspectives Episode 6",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/industry-perspectives-episode-6",
+  "date": "2026-11-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "959990e05a099afb",
+  "title": "Impact of oil price moderation on indian macros 12 21",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-11/impact-of-oil-price-moderation-on-indian-macros-12-21.pdf",
   "date": "2026-11-12",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -2189,21 +2976,20 @@
   "first_seen": "2026-12-15"
  },
  {
-  "id": "31e482d9f9b2e099",
-  "title": "Vemo united kingdom",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-united-kingdom.html",
+  "id": "5a3dfadbdebfb41c",
+  "title": "Real GDP Growth for Q2 FY27 at ~7.8% and Nominal GDP at 11-11.5%",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/Pre-GDP+Q2+FY27_SBI+Research.pdf/fdb66d4c-54c2-155e-ad4b-da3a13e114ae",
   "date": "2026-11-11",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "fb0d01f196496807",
-  "title": "Vemo europe",
+  "title": "Our economic outlook for the euro area",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -2211,12 +2997,23 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-europe.html",
   "date": "2026-11-11",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "31e482d9f9b2e099",
+  "title": "Our economic outlook for the United Kingdom",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-united-kingdom.html",
+  "date": "2026-11-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "655fb4f29feb43a9",
-  "title": "Vemo china",
+  "title": "Our economic outlook for China",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -2224,12 +3021,11 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-china.html",
   "date": "2026-11-11",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "df1c5af935c61a0d",
-  "title": "Better vantage season three episode three",
+  "title": "Is your portfolio ready for the next decade?",
   "publisher": "Vanguard",
   "series": "Insights and economic outlook",
   "category": "us",
@@ -2237,8 +3033,7 @@
   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-three.html",
   "date": "2026-11-11",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "8cdfc14340a44d52",
@@ -2251,45 +3046,6 @@
   "date": "2026-11-10",
   "date_precision": "day",
   "first_seen": "2026-12-15"
- },
- {
-  "id": "58ae9b02ea03df8b",
-  "title": "Vemo mexico",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-mexico.html",
-  "date": "2026-11-10",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
- },
- {
-  "id": "f7cc5991fdd8c411",
-  "title": "Vemo canada",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-canada.html",
-  "date": "2026-11-10",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
- },
- {
-  "id": "54849062c10fa1bf",
-  "title": "Vemo brazil",
-  "publisher": "Vanguard",
-  "series": "Insights and economic outlook",
-  "category": "us",
-  "source": "vanguard-insights",
-  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-brazil.html",
-  "date": "2026-11-10",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
  },
  {
   "id": "dfa30435df323ed4",
@@ -2305,7 +3061,7 @@
  },
  {
   "id": "9078e601d9302976",
-  "title": "Regional roundup coast to coast growth",
+  "title": "Regional Roundup: Coast-to-coast growth",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -2313,12 +3069,11 @@
   "url": "https://institute.bankofamerica.com/economic-insights/regional-roundup-coast-to-coast-growth.html",
   "date": "2026-11-10",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "0071a461950d70ae",
-  "title": "Quantum dictionary part 1",
+  "title": "Quantum dictionary, part 1: Decoding the fundamentals",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -2326,12 +3081,11 @@
   "url": "https://institute.bankofamerica.com/transformation/quantum-dictionary-part-1.html",
   "date": "2026-11-10",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "b9ed691fae71113e",
-  "title": "Policy options are available now to lower us mortgage rates",
+  "title": "Policy Options Are Available Now to Lower U.S. Mortgage Rates",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -2339,21 +3093,43 @@
   "url": "https://www.pimco.com/us/en/insights/policy-options-are-available-now-to-lower-us-mortgage-rates",
   "date": "2026-11-10",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
-  "id": "9f7a5c9083935811",
-  "title": "Older generation spending",
-  "publisher": "Bank of America",
-  "series": "Bank of America Institute",
+  "id": "58ae9b02ea03df8b",
+  "title": "Our economic outlook for Mexico",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
   "category": "us",
-  "source": "bofa-institute",
-  "url": "https://institute.bankofamerica.com/economic-insights/older-generation-spending.html",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-mexico.html",
   "date": "2026-11-10",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f7cc5991fdd8c411",
+  "title": "Our economic outlook for Canada",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-canada.html",
+  "date": "2026-11-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "54849062c10fa1bf",
+  "title": "Our economic outlook for Brazil",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-brazil.html",
+  "date": "2026-11-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "c346fa85fb582e72",
@@ -2411,6 +3187,18 @@
   "category": "us",
   "source": "fip-philadelphia",
   "url": "https://fedinprint.org/item/fedpsp/104053",
+  "date": "2026-11-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "9f7a5c9083935811",
+  "title": "COLA comfort for older consumers?",
+  "publisher": "Bank of America",
+  "series": "Bank of America Institute",
+  "category": "us",
+  "source": "bofa-institute",
+  "url": "https://institute.bankofamerica.com/economic-insights/older-generation-spending.html",
   "date": "2026-11-10",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -2621,7 +3409,7 @@
  },
  {
   "id": "4ec29702581f6c0c",
-  "title": "Campaign spending the hidden boost behind us consumer resilience",
+  "title": "Macro Signposts | Campaign Spending: The Hidden Boost Behind U.S. Consumer Resilience",
   "publisher": "PIMCO",
   "series": "Insights",
   "category": "us",
@@ -2629,8 +3417,7 @@
   "url": "https://www.pimco.com/us/en/insights/campaign-spending-the-hidden-boost-behind-us-consumer-resilience",
   "date": "2026-11-06",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "6e4be18ae69b0ade",
@@ -2837,6 +3624,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "e83b39bfa3e58e1d",
+  "title": "What drives bond yields",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-11/what-drives-bond-yields.pdf",
+  "date": "2026-11-03",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "445890da2442e4e5",
   "title": "More Than Money: Job Quality, Employment, and Occupational Change through the Pandemic",
   "publisher": "Federal Reserve Bank of Atlanta",
@@ -2969,6 +3768,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "9f16d964a7c7181d",
+  "title": "FY27 FISCAL MATHS REVEAL SIGNIFICANT CHALLENGES",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/03112026_Ecowrap_20261102.pdf/0942566e-20f6-e8ab-66da-1e3e235348bc",
+  "date": "2026-11-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "b608b826f2153f8b",
   "title": "Examining the Beliefs of Professional Forecasters",
   "publisher": "Federal Reserve Bank of Cleveland",
@@ -2989,6 +3800,18 @@
   "source": "stlfed-on-the-economy",
   "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/does-money-supply-growth-predict-us-inflation",
   "date": "2026-11-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "20ab67b037afe880",
+  "title": "US Yield, Domestic Yield and Rupee Rate",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/03112026_Ecowrap_20261101.pdf/290ce4c5-002f-8b69-8d38-57a13bfa902e",
+  "date": "2026-11-01",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -3065,6 +3888,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "cbecbaacd5a9915d",
+  "title": "Monthly market outlook november 2026",
+  "publisher": "Motilal Oswal Mutual Fund",
+  "series": "Monthly Market Outlook",
+  "category": "india_mf",
+  "source": "motilal-mf-outlook",
+  "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-november-2026-by-prateek-agrawal",
+  "date": "2026-11-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "a8dae3facb779664",
   "title": "Estimating the Impact of Intergovernmental Transfers on Employment: Evidence from the American Rescue Plan Act",
   "publisher": "Federal Reserve Bank of Chicago",
@@ -3074,6 +3909,18 @@
   "url": "https://fedinprint.org/item/fedhle/104129",
   "date": "2026-11-01",
   "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "a3d40cc7e0dbce73",
+  "title": "Bob economics cpi 12nov2026 12 29",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bob-economics-cpi-12nov2026-12-29.pdf",
+  "date": "2026-11-01",
+  "date_precision": "month",
   "first_seen": "2026-12-15"
  },
  {
@@ -3150,7 +3997,7 @@
  },
  {
   "id": "9c080991fe7e5466",
-  "title": "Quantum dictionary part 2",
+  "title": "Quantum dictionary, part 2: From potential to progress",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3158,8 +4005,7 @@
   "url": "https://institute.bankofamerica.com/transformation/quantum-dictionary-part-2.html",
   "date": "2026-10-30",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "d29fc714c42bca40",
@@ -3169,6 +4015,18 @@
   "category": "us",
   "source": "fip-cleveland",
   "url": "https://fedinprint.org/item/fedcwq/104003/original",
+  "date": "2026-10-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "53e040f9ee7540ae",
+  "title": "India’s Consumption Journey",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/HCES_SBI+Research_31102026.pdf/4115f4c4-5cd2-0d56-2260-bc05d0b29e42",
   "date": "2026-10-30",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -3234,6 +4092,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "ba595b4c39a9f166",
+  "title": "FOMC Statement: October 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-october-2026/",
+  "date": "2026-10-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "0dcbd092fdcab325",
   "title": "Oil Prices and Resilient Portfolios",
   "publisher": "Bank of America",
@@ -3271,7 +4141,7 @@
  },
  {
   "id": "7e65900343b0b5e7",
-  "title": "Insurance costs",
+  "title": "Insurance costs hit the brakes",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3279,12 +4149,11 @@
   "url": "https://institute.bankofamerica.com/economic-insights/insurance-costs.html",
   "date": "2026-10-26",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "a9354853b03b9b0f",
-  "title": "Consumer checkpoint october 2026",
+  "title": "Consumer Checkpoint: Strength in numbers",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3292,12 +4161,11 @@
   "url": "https://institute.bankofamerica.com/economic-insights/consumer-checkpoint-october-2026.html",
   "date": "2026-10-26",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "c7f4fd91f26eded0",
-  "title": "Business checkpoint october 2026",
+  "title": "Business Checkpoint: Looking into the logistics",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3305,8 +4173,19 @@
   "url": "https://institute.bankofamerica.com/economic-insights/business-checkpoint-october-2026.html",
   "date": "2026-10-26",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "32116a2d1f1236d6",
+  "title": "FROM DIVERGENCE TO CONVERGENCE IN RBI POLICY COMMUNICATION",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/23102026_Ecowrap_20261023.pdf/87cbf89f-7153-08f1-04d6-06c48abc6f2e",
+  "date": "2026-10-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "0ea082b9f76b0515",
@@ -3328,6 +4207,18 @@
   "category": "us",
   "source": "merrill-cmo",
   "url": "https://www.ml.com/capital-market-outlook/capital-market-outlook-oct-19-2026.html",
+  "date": "2026-10-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ae6fa16bf5231e06",
+  "title": "MPC minutes for October reveal a distinctive twist",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/23102026_MPC+Minutes_Oct_SBI+Research.pdf/be0f7c25-e4ec-a71f-4ba1-6d185f70d259",
   "date": "2026-10-21",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -3358,7 +4249,7 @@
  },
  {
   "id": "5fa2613d68f33e38",
-  "title": "Monthly employment report september 2026",
+  "title": "The Institute Employment Report: September 2026",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3366,8 +4257,7 @@
   "url": "https://institute.bankofamerica.com/economic-insights/monthly-employment-report-september-2026.html",
   "date": "2026-10-20",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "64f37072589da3a1",
@@ -3514,6 +4404,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "484649bafb2b40f4",
+  "title": "MORE POLICY STEPS MAY BE WARRANTED BY THE GOVERNMENT AND RBI TO SUPPORT RUPEE",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/15102026_Ecowrap_20261015.pdf/bed578a3-c75c-a70e-a69c-2223c662759f",
+  "date": "2026-10-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "cb7f3133bb2510e7",
   "title": "Financially Distressed Consumers May Have Turned to High-Cost Credit to Cope with Inflation",
   "publisher": "Federal Reserve Bank of Kansas City",
@@ -3546,6 +4448,18 @@
   "source": "stlfed-on-the-economy",
   "url": "https://www.stlouisfed.org/on-the-economy/2026/oct/banking-analytics-largest-banks-trading-assets-surge-recent-quarters",
   "date": "2026-10-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "93957d407f2990e7",
+  "title": "Why are institutional investors turning to forests and farmland?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/why-are-institutional-investors-turning-to-forests-and-farmland/",
+  "date": "2026-10-14",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -3754,6 +4668,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "820ef432609623fc",
+  "title": "RBI UNVEILS A BAZOOKA: RUPEE LIKELY TO TEST 94.50 LEVELS IN SHORT TERM",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/12102026_Ecowrap_20261012.pdf/4ed92c4b-e98d-815c-a9a2-47a8a2f97a43",
+  "date": "2026-10-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "9db5561c231acdd3",
   "title": "Equity Market Outlook for Oct 2026",
   "publisher": "ICICI Prudential Mutual Fund",
@@ -3761,6 +4687,18 @@
   "category": "india_mf",
   "source": "icicipru-mf-outlook",
   "url": "https://www.icicipruamc.com/blob/knowledgecentre/general-material/market-outlook/monthly/Equity%20Market%20Outlook%20for%20Oct%202026.pdf",
+  "date": "2026-10-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f82bcf1126821f62",
+  "title": "CPI INFLATION LIKELY TO PEAK AT 6.7%-6.8% IN NOV",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/13102026_Ecowrap_20261012_CPI.pdf/f280c250-f70f-7fe9-25f1-d246a5f4c0eb",
   "date": "2026-10-12",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -3797,6 +4735,18 @@
   "category": "us",
   "source": "fip-cleveland",
   "url": "https://fedinprint.org/item/fedcwq/103918/original",
+  "date": "2026-10-09",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2eb3d2ce134da1f2",
+  "title": "IT’S TIME FOR LOUDER ACTION BY THE RBI IN TANDEM WITH THE GOVERNMENT",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/09102026_Ecowrap_20261009.pdf/36a52352-e5ea-a51e-6054-260950be5963",
   "date": "2026-10-09",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -3910,6 +4860,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "01de9b0b8f64d5cc",
+  "title": "RBI POLICY: 25 BPS RATE HIKE",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/07102026_Ecowrap_20261007.pdf/adde856e-cf32-885d-cccd-796f9ae5ec6e",
+  "date": "2026-10-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "a3b1b0a6f3bffda2",
   "title": "Pricing Inflation Swaps in the Japanese Bond Market",
   "publisher": "Federal Reserve Bank of San Francisco",
@@ -3922,21 +4884,8 @@
   "first_seen": "2026-12-15"
  },
  {
-  "id": "1e491277afe68204",
-  "title": "Older consumers",
-  "publisher": "Bank of America",
-  "series": "Bank of America Institute",
-  "category": "us",
-  "source": "bofa-institute",
-  "url": "https://institute.bankofamerica.com/economic-insights/older-consumers.html",
-  "date": "2026-10-07",
-  "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
- },
- {
   "id": "0ccc2aed0c8a4fe0",
-  "title": "Nuclear energy industry",
+  "title": "Nuclear energy: One industry, many reactors",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -3944,8 +4893,7 @@
   "url": "https://institute.bankofamerica.com/sustainability/nuclear-energy-industry.html",
   "date": "2026-10-07",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "a7fa65c4539011c8",
@@ -3955,6 +4903,18 @@
   "category": "us",
   "source": "nyfed-liberty-street",
   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/firm-heterogeneity-and-the-response-of-investment-to-monetary-policy/",
+  "date": "2026-10-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "1e491277afe68204",
+  "title": "Entering the age of the older consumer",
+  "publisher": "Bank of America",
+  "series": "Bank of America Institute",
+  "category": "us",
+  "source": "bofa-institute",
+  "url": "https://institute.bankofamerica.com/economic-insights/older-consumers.html",
   "date": "2026-10-07",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -4068,6 +5028,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "0143cef111391032",
+  "title": "Lens of taylors rule oct26 05 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-10/lens-of-taylors-rule-oct26-05-08.pdf",
+  "date": "2026-10-05",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "c9a8e97cc466fb6c",
   "title": "Insured, but Still on the Hook: Who Bears the Most Risk in Homeowner’s Insurance?",
   "publisher": "Federal Reserve Bank of New York",
@@ -4104,6 +5076,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "af4c68c8d4bf82ed",
+  "title": "Prelude to MPC Meeting: October 5-7, 2026 Amidst",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/03102026_Pre_Monetary_Policy_Oct26_SBI+Research.pdf/26e9ae73-2315-ea16-96c7-be0eb35528c2",
+  "date": "2026-10-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "87f6197e5f6c5664",
   "title": "In a Tale of Two Farm Economies, the Oklahoma Ag Economy Contrasts With the Rest of the Tenth District",
   "publisher": "Federal Reserve Bank of Kansas City",
@@ -4123,6 +5107,18 @@
   "category": "us",
   "source": "stlfed-on-the-economy",
   "url": "https://www.stlouisfed.org/on-the-economy/2026/oct/flash-report-unemployment-rises-slightly-job-growth-slows-september",
+  "date": "2026-10-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "db8aa223ab4fe1c8",
+  "title": "Are data centers to blame for higher electricity bills?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/are-data-centers-to-blame-for-higher-electricity-bills/",
   "date": "2026-10-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -4260,6 +5256,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "cd2e2999ef647025",
+  "title": "Monthly market outlook october 2026",
+  "publisher": "Motilal Oswal Mutual Fund",
+  "series": "Monthly Market Outlook",
+  "category": "india_mf",
+  "source": "motilal-mf-outlook",
+  "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-october-2026-by-prateek-agarwal",
+  "date": "2026-10-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "6670ea7486c2dcda",
+  "title": "Monthly economic buffet 8oct2026 08 06",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-economic-buffet-8oct2026-08-06.pdf",
+  "date": "2026-10-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "bd3f337b52647b98",
   "title": "Index of Industrial Production (IIP) likely inched-up at 10.8% in Oct’26, sharp low base effect to show numbers up",
   "publisher": "Union Bank of India",
@@ -4272,8 +5292,20 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d1d2458e75b4c794",
+  "title": "Equity House View, 1 October 2026",
+  "publisher": "Tata Mutual Fund",
+  "series": "Equity House View",
+  "category": "india_mf",
+  "source": "tata-mf-house-view",
+  "url": "https://www.tatamutualfund.com/expert-speak/equity-house-view/equity-house-view-october-2026-01-10-2026",
+  "date": "2026-10-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "36c29af97732a4ec",
-  "title": "Business checkpoint september 2026",
+  "title": "Business Checkpoint: Bigger and better",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -4281,8 +5313,19 @@
   "url": "https://institute.bankofamerica.com/economic-insights/business-checkpoint-september-2026.html",
   "date": "2026-10-01",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "e2af76d7315f64d9",
+  "title": "Bob economics cpi 12oct2026 12 36",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bob-economics-cpi-12oct2026-12-36.pdf",
+  "date": "2026-10-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "bdbd10cbde3910b4",
@@ -4305,6 +5348,18 @@
   "source": "fip-philadelphia",
   "url": "https://fedinprint.org/item/fedpwp/103867/original",
   "date": "2026-10-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "c14fa841055f5ccf",
+  "title": "The State of Higher Education in India since 2014",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/30092026_State+of+Higher+Education+in+India_SBI+Research.pdf/56de4a32-7794-fd6e-0394-209ab1e37e8a",
+  "date": "2026-09-30",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -4381,8 +5436,116 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "b1f8077e8b16cb6c",
+  "title": "3banks and nbfc sectoral credit",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/3banks-and-nbfc-sectoral-credit.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "7f8b461e12732210",
+  "title": "2banks and nbfcs in q1",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/2banks-and-nbfcs-in-q1.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "5b68d60b1a756290",
+  "title": "1ato in fy26",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/1ato-in-fy26.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2636efefd0a5196f",
+  "title": "18rbi dollar measures roundup",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/18rbi-dollar-measures-roundup.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d997100c0888752b",
+  "title": "15how indias yield curve have evolved",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/15how-indias-yield-curve-have-evolved.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "dda3a9b8835b5c82",
+  "title": "14ft in apr jul",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/14ft-in-apr-jul.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "6848b9eb7edc7ee8",
+  "title": "13equity market in 5m fy27",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/13equity-market-in-5m-fy27.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "48793fca54b13f20",
+  "title": "12credit growth profile july 2026",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/12credit-growth-profile-july-2026.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "033bd502001719ce",
+  "title": "11corporate results q1fy27",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: thematic reports",
+  "category": "india",
+  "source": "bob-thematic",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/thematic-reports/2026/26-06/new/11corporate-results-q1fy27.pdf",
+  "date": "2026-09-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "ea472491155b1062",
-  "title": "Hobby economy",
+  "title": "The hobby economy and the price of fun",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -4390,8 +5553,7 @@
   "url": "https://institute.bankofamerica.com/economic-insights/hobby-economy.html",
   "date": "2026-09-29",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "40f0ee736ac124ef",
@@ -4479,7 +5641,7 @@
  },
  {
   "id": "239e65c2aae1f64e",
-  "title": "Consumer checkpoint september 2026",
+  "title": "Consumer Checkpoint: Still sizzling",
   "publisher": "Bank of America",
   "series": "Bank of America Institute",
   "category": "us",
@@ -4487,8 +5649,7 @@
   "url": "https://institute.bankofamerica.com/economic-insights/consumer-checkpoint-september-2026.html",
   "date": "2026-09-28",
   "date_precision": "day",
-  "first_seen": "2026-12-15",
-  "needs_title": true
+  "first_seen": "2026-12-15"
  },
  {
   "id": "5ae1a3bf8debff99",
@@ -4510,6 +5671,18 @@
   "category": "us",
   "source": "fip-atlanta",
   "url": "https://fedinprint.org/item/fedawp/103988/original",
+  "date": "2026-09-25",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "28e9fc1462dfca11",
+  "title": "Monthly chartbook 25 09 2026",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-chartbook-25-09-2026.pdf",
   "date": "2026-09-25",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -4594,6 +5767,18 @@
   "category": "us",
   "source": "fip-kansascity",
   "url": "https://fedinprint.org/item/fedkeb/103814",
+  "date": "2026-09-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "0bf733e26de3f549",
+  "title": "How will higher rates affect private credit?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/how-will-higher-rates-affect-private-credit/",
   "date": "2026-09-23",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -4755,6 +5940,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "22fa0dbe60fb4b4c",
+  "title": "THE MIRROR HAS TWO FACES: A 5 TRILLION ‘LOSS’ BECAUSE OF THE FCNR(B) SCHEME AS BEING ATTRIBUTED BY AN AUGUST SCHOOL OF NAYSAYERS IS ACTUALLY A 5.5 TRILLION PROFIT NOTIONALLY FOR THE BANKS AND RBI",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/19092026_Ecowrap_20260918.pdf/717358aa-30f0-3449-4c59-6ab51a2b51c1",
+  "date": "2026-09-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "48b59719ca9590a4",
   "title": "Risk Appetite and Monetary Transmission",
   "publisher": "Federal Reserve Bank of San Francisco",
@@ -4791,6 +5988,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "016e06bc4b6ac44b",
+  "title": "10bonds wrap 17sep2026",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/new/10bonds-wrap-17sep2026.pdf",
+  "date": "2026-09-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "9d08ec0ecb936eb3",
   "title": "Equity Market Outlook for Sep 2026",
   "publisher": "ICICI Prudential Mutual Fund",
@@ -4803,6 +6012,42 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "15072a80b40bfd25",
+  "title": "OCTOBER AND DECEMBER MPC MEETS CAN BE PERFECT PITCH FOR NUANCED RATE HIKE CALLS OF 25 BPS EACH",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/15092026_Ecowrap_20260915.pdf/012c2f17-e75e-dd40-f13b-1fff53cd01f0",
+  "date": "2026-09-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "9b062827b5e42c76",
+  "title": "FIRST RATE HIKE OF 25 BPS IN OCTOBER 2026",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/15092026_Ecowrap_20260911.pdf/967de43e-c51d-cc50-6633-16e2f68bad39",
+  "date": "2026-09-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "70104b260bbd693b",
+  "title": "Building Viksit Bharat Together",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/11092026_Viksit_Bharat_SBI+Report.pdf/fdb6b18a-761e-3890-5515-98e2bc498be3",
+  "date": "2026-09-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "1939c3d8c574890b",
   "title": "Fixed Income Outlook for Sep 2026",
   "publisher": "ICICI Prudential Mutual Fund",
@@ -4811,6 +6056,30 @@
   "source": "icicipru-mf-outlook",
   "url": "https://www.icicipruamc.com/blob/knowledgecentre/general-material/market-outlook/monthly/Fixed%20Income%20Outlook%20for%20Sep%202026.pdf",
   "date": "2026-09-09",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d429fcd1f12ad104",
+  "title": "Explaining the missing adjustment of Rs 6 lakh crores in Nominal GDP",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/08092026_Ecowrap_20260908.pdf/df425c5e-f5f5-e43c-bf64-48207b2b45fc",
+  "date": "2026-09-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "6fcad0bae4f202d1",
+  "title": "17monsoon progress 5sep2026",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/new/17monsoon-progress-5sep2026.pdf",
+  "date": "2026-09-05",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -4935,6 +6204,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "4dc019e54fd5f697",
+  "title": "FY27 Q1 GDP GROWTH REVISIONS ARE PART & PARCEL OF GDP NUMBERS",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/02092026Ecowrap20260902+%281%29.pdf/1b08b20b-a975-4790-61e8-e815da556bd5",
+  "date": "2026-09-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "15924fa36dfa3069",
   "title": "What Work Does Generative AI Do?",
   "publisher": "Federal Reserve Bank of St. Louis",
@@ -4990,6 +6271,18 @@
   "category": "india_mf",
   "source": "ppfas-outreach",
   "url": "https://amc.ppfas.com/newsletter/2026/outreach-september-2026/",
+  "date": "2026-09-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "a52b6d6a04a3b62d",
+  "title": "Monthly market outlook september 2026",
+  "publisher": "Motilal Oswal Mutual Fund",
+  "series": "Monthly Market Outlook",
+  "category": "india_mf",
+  "source": "motilal-mf-outlook",
+  "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-september-2026-by-prateek-agrawal",
   "date": "2026-09-01",
   "date_precision": "month",
   "first_seen": "2026-12-15"
@@ -5235,6 +6528,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "f49dc5722285127b",
+  "title": "What are the tax advantages of real estate funds?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-are-the-tax-advantages-of-real-estate-funds/",
+  "date": "2026-08-19",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "0bc7633b5c793b23",
   "title": "How Much Did Labor Productivity Gains Offset the Inflationary Impact of the 2025 Tariffs?",
   "publisher": "Federal Reserve Bank of Boston",
@@ -5284,6 +6589,162 @@
   "backfill": true
  },
  {
+  "id": "2f17a5f221983000",
+  "title": "Price picture 09 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/price-picture-09-08.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "ad153abb5ea0bf41",
+  "title": "Price picture 07 13",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/price-picture-07-13.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "26a908b5eafc942d",
+  "title": "Outlook 2024 by Nilesh Shah: An overview",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/outlook_2024_by_nilesh_shah_an_overview",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "5acbc39f6c730d9f",
+  "title": "Outlook 2023 by Nilesh Shah: An overview",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/outlook_2023_by_nilesh_shah_an_overview",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "690518b7658e663a",
+  "title": "Monthly economic buffet 05 14",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-economic-buffet-05-14.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "60812a4ea3ec6d23",
+  "title": "Monthly economic buffet 05 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/monthly-economic-buffet-05-08.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "06d90c3f38526213",
+  "title": "Monthly economic buffet 05 07",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2024/monthly-economic-buffet-05-07.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "6e91f4aa4ca652ef",
+  "title": "Monthly economic buffet 03 22",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/monthly-economic-buffet-03-22.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "5da466f02b3f28c6",
+  "title": "Monthly chartbook oct 26",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-chartbook-oct-26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "5bfcb4e79bed7c6d",
+  "title": "Monthly chartbook nov 26 26 29",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-chartbook-nov-26-26-29.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "0cfd13832995e7a4",
+  "title": "Monthly chartbook 09 12",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2024/monthly-chartbook-09-12.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "0236a2408195627e",
+  "title": "Monthly Market Outlook by Nilesh Shah: India an Oasis in Global Desert",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/monthly-market-outlook-by-mr-nilesh-shah-india-an-oasis-in-global-desert",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
   "id": "934a1740df5cb848",
   "title": "Latest Week Ahead",
   "publisher": "Wells Fargo",
@@ -5304,6 +6765,19 @@
   "category": "us",
   "source": "wells-fargo-economics",
   "url": "https://wellsfargo.bluematrix.com/links2/doc/html/3764d006-2c17-4cc1-9072-58841cc7eafe",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "eba100b846e9d3ea",
+  "title": "June 2023 Fixed-Income Markets Outlook by Abhishek Bisen | Kotak Mutual Fund",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/whats-in-store-for-fixed-income-markets-monthly-outlook-by-abhishek-bisen",
   "date": null,
   "date_precision": "",
   "first_seen": "2026-12-15",
@@ -5570,6 +7044,19 @@
   "backfill": true
  },
  {
+  "id": "e2fdbe947dea87a2",
+  "title": "India Capital Goods Sector Outlook 2026 | Kotak Mutual Fund",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/capital-goods-sector-outlook-india",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
   "id": "22c660276ff65f91",
   "title": "India : Sep’26 CPI inflation spikes to 5.54% as expected; further 50bps rate hikes seen in the ongoing cycle",
   "publisher": "Union Bank of India",
@@ -5629,6 +7116,201 @@
   "category": "india",
   "source": "union-bank-research",
   "url": "https://www.unionbankofindia.bank.in/pdf/India-August26-inflation-seen-edging-up-to-near-mark-rate-hike-on-the-table.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "7a4220910dd47f3f",
+  "title": "Global Metals Sector Outlook: India Demand & Supply Trends",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/global-metal-sector-outlook",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "f337d42fc18d068c",
+  "title": "Global Investment Outlook 2026: Reflation, Currencies & EMs",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/global-investment-outlook-2026-reflation-currency-shifts",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "6de2cfeb5176e26a",
+  "title": "DSP Netra: Sept 26",
+  "publisher": "DSP Mutual Fund",
+  "series": "Netra (monthly)",
+  "category": "india_mf",
+  "source": "dsp-mf-netra",
+  "url": "https://www.dspim.com/latest-literature/dspnetra-sept-26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "741a51e9cd2ae62e",
+  "title": "DSP Netra: Oct 26",
+  "publisher": "DSP Mutual Fund",
+  "series": "Netra (monthly)",
+  "category": "india_mf",
+  "source": "dsp-mf-netra",
+  "url": "https://www.dspim.com/latest-literature/dspnetra-5thoct26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "2ea735d0c28a6268",
+  "title": "DSP Netra: Nov 26",
+  "publisher": "DSP Mutual Fund",
+  "series": "Netra (monthly)",
+  "category": "india_mf",
+  "source": "dsp-mf-netra",
+  "url": "https://www.dspim.com/latest-literature/dspnetra-5thnov26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "14b49e924cae0913",
+  "title": "DSP Netra: Aug 26",
+  "publisher": "DSP Mutual Fund",
+  "series": "Netra (monthly)",
+  "category": "india_mf",
+  "source": "dsp-mf-netra",
+  "url": "https://www.dspim.com/latest-literature/dspnetra-aug26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "fda53e6340a69c74",
+  "title": "Bonds wrap",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bonds-wrap.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "f8655f7c7daf06a3",
+  "title": "Bob economics monthly economic buffet 02 08",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/bob-economics-monthly-economic-buffet-02-08.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "1b2625fb2a169648",
+  "title": "Bob economics monthly economic 09 14",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bob-economics-monthly-economic-09-14.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "01a289a9ac61b84f",
+  "title": "Bob economics monthly economic 03 14",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/bob-economics-monthly-economic-03-14.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "4939e96d9fefcce3",
+  "title": "Bob economics monthly chartbook 10 09",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/bob-economics-monthly-chartbook-10-09.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "73b83f9122c74489",
+  "title": "Bob economics inr performance 02 14",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/bob-economics-inr-performance-02-14.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "21f5495443863e4d",
+  "title": "Bob economics cpi 13jan25 13 27",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/bob-economics-cpi-13jan25-13-27.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "f61658ba269a6172",
+  "title": "Bob economics 11 06",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2025/bob-economics-11-06.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15",
+  "backfill": true
+ },
+ {
+  "id": "8736a244c8788f15",
+  "title": "Biotechnology Sector Outlook: Global Trends & India Bioeconomy Growth",
+  "publisher": "Kotak Mutual Fund",
+  "series": "Market outlook blogs",
+  "category": "india_mf",
+  "source": "kotak-mf-outlook",
+  "url": "https://www.kotakmf.com/Information/blogs/biotechnology-sector-outlook-india",
   "date": null,
   "date_precision": "",
   "first_seen": "2026-12-15",
