@@ -189,7 +189,7 @@ def items_needing_title(items, source_id: str) -> list[dict]:
 
 
 def enrich(source: dict, entry: Entry, fetcher: Fetcher) -> None:
-    """For sitemap items: read the article page's <head> for a real title and published date."""
+    """For sitemap items (and others with fetch_titles): read the article page's <head> for a real title and published date."""
     if _is_document(entry.url):
         return
     try:
@@ -241,7 +241,7 @@ def run(sources: list[dict], data_dir: Path, fetcher: Fetcher, now: datetime | N
         new_count = 0
         budget = source.get("max_page_fetches", DEFAULTS["max_page_fetches"])
         ignored: list[str] = st.get("ignored", [])
-        wants_pages = source["type"] == "sitemap" and source.get("fetch_titles", True)
+        wants_pages = source.get("fetch_titles", source["type"] == "sitemap")
         evergreen = re.compile(source["evergreen_pattern"]) if source.get("evergreen_pattern") else None
         for e in entries:
             # A page that keeps one address and is replaced each issue (e.g. a weekly recap): each issue, told

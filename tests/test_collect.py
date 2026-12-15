@@ -162,6 +162,15 @@ class Run(unittest.TestCase):
         self.assertNotIn("https://s.com/insights/beta", f2.calls)
 
 
+    def test_links_source_can_read_titles_from_pages(self):
+        src = {"id": "w", "publisher": "W", "category": "india_pms", "type": "links", "url": "https://w.com/tag/",
+               "pattern": r"/blog/[a-z-]+/$", "fetch_titles": True, "title_strip": r"\s*\|\s*W Research$"}
+        p = {"https://w.com/tag/": '<div><a href="/blog/why-rising/">Tag Tag Why rising? Ann Lee \u00b7 08 Dec 2026</a></div>',
+             "https://w.com/blog/why-rising/": '<head><title>Why rising? | W Research</title></head>'}
+        run([src], self.dir, FakeFetcher(p), now=NOW)
+        self.assertEqual([it["title"] for it in self.items()], ["Why rising?"])
+
+
 class Helpers(unittest.TestCase):
     def test_normalize_url(self):
         self.assertEqual(normalize_url("HTTPS://X.com/a/?utm_source=x&id=3#frag"), "https://x.com/a?id=3")
