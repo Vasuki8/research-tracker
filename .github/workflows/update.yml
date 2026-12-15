@@ -1,0 +1,74 @@
+name: Update
+
+# Checks every source twice a day, adds new reports to data/, and commits the change. Cloudflare Pages rebuilds the
+# site from each commit (build command: python -m tracker.build, output folder: site). GitHub may start scheduled
+# runs late, sometimes by hours; for a daily list of reports that is acceptable.
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 India, 20:30 Toronto (previous day)
+    - cron: "30 13 * * *"  # 19:00 India, 08:30 Toronto
+  workflow_dispatch:
+    inputs:
+      only:
+        description: Source ids to check (space separated); empty checks all
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "tracker/**"
+      - "sources.json"
+      - "tests/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Collect new reports
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then python -m tracker.collect --only $ONLY; else python -m tracker.collect; fi
+      - name: Build check
+        run: python -m tracker.build
+      - name: Source summary
+        run: |
+          python - <<'PY'
+          import json
+          st = json.load(open("data/status.json"))
+          bad = {k: v.get("error", "") for k, v in st.items() if v.get("state") in ("error", "blocked")}
+          print(f"{len(st) - len(bad)} sources ok, {len(bad)} need attention")
+          for k, v in sorted(bad.items()):
+              print(f"  {k}: {v}")
+          PY
+      - name: Commit data
+        run: |
+          git config user.name "research-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update reports $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          exit 1

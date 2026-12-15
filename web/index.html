@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Tracker: bank, institution and mutual fund research</title>
+<meta name="description" content="New market reports, outlooks and insights from US and Indian banks and institutions and Indian mutual funds, linked to each publisher's own page.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Research Tracker</h1>
+    <p class="sub">New market reports, outlooks and insights from US and Indian banks and institutions and Indian mutual funds. Each entry links to the publisher's own page.</p>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-reports" aria-selected="true" data-view="reports">Reports</button>
+      <button role="tab" id="tab-sources" aria-selected="false" data-view="sources">Sources</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-reports">
+    <form class="filters" id="filters" onsubmit="return false">
+      <div class="chips" id="cat-chips" role="group" aria-label="Category"></div>
+      <div class="row">
+        <label>Search <input type="search" id="q" placeholder="Title, publisher or series" autocomplete="off"></label>
+        <label>Publisher <select id="publisher"><option value="">All publishers</option></select></label>
+        <label>Period
+          <select id="period">
+            <option value="7">Last 7 days</option>
+            <option value="30" selected>Last 30 days</option>
+            <option value="90">Last 90 days</option>
+            <option value="all">All dates</option>
+            <option value="custom">Custom range</option>
+          </select>
+        </label>
+        <label class="custom">From <input type="date" id="from"></label>
+        <label class="custom">To <input type="date" id="to"></label>
+        <button type="button" id="reset" class="link">Clear filters</button>
+      </div>
+    </form>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ol class="items" id="items"></ol>
+    <p class="empty" id="empty" hidden>No reports match these filters.</p>
+  </section>
+
+  <section id="view-sources" hidden>
+    <p class="note">Each source is checked once a day. A source shows <b>needs attention</b> when its last check failed or its site refused the request; its earlier reports stay listed.</p>
+    <div class="table-wrap">
+      <table class="sources">
+        <thead><tr><th>Publisher</th><th>Series</th><th>Category</th><th>Status</th><th>Latest new item</th><th>Items</th></tr></thead>
+        <tbody id="source-rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p id="built"></p>
+  <p>Only titles, dates and links are stored. Reports belong to their publishers; some full research is for clients only and is not listed. Dates marked <i>first seen</i> are the day the tracker found the item, because the publisher's page gave no date.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
