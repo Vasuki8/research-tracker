@@ -33,7 +33,13 @@ SAMPLES = {
     "union-bank-research": ("https://www.unionbankofindia.bank.in/pdf/india-sept26-wpi-surprised-at-4yr-highs-on-broad-based-pickup-led-by-core-sub-segment.pdf", "https://www.unionbankofindia.bank.in/en/pdf/x.pdf"),
     "axis-bank-research": ("https://www.axis.bank.in/burgundy-private/economic-research-monsoon-passes-2009-level-crop-risks-remain", "https://www.axis.bank.in/burgundy-private/our-insights"),
     "dea-monthly-review": ("https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20February%202026.pdf", "https://dea.gov.in/files/budget.pdf"),
-    "hdfc-mf-market-review": ("https://www.hdfcfund.com/learn/macros-markets-more/market-review/market-review-december-2026", "https://www.hdfcfund.com/learn/macros-markets-more/market-review"),
+    "icicipru-mf-month-gone-by": ("https://www.icicipruamc.com/blob/knowledgecentre/story-mania/month-gone-by/September%202026.pdf", "https://www.icicipruamc.com/blob/knowledgecentre/general-material/market-outlook/monthly/x.pdf"),
+    "icicipru-mf-insights": ("https://www.icicipruamc.com/blob/knowledgecentre/ipru-insights/IPRU%20INSIGHTS_Issue%2005,%202026.pdf", "https://www.icicipruamc.com/blob/knowledgecentre/story-mania/month-gone-by/September%202026.pdf"),
+    "marcellus-newsletter": ("https://marcellus.in/newsletter/marcellus-erudite/portfolio-snapshot-for-oct-26/", "https://marcellus.in/newsletter/"),
+    "ask-im-monthly": ("https://content.askfinancials.com/uploads/Monthly_Outlook_October_2026_6d492b32f7.pdf", "https://content.askfinancials.com/uploads/Factsheet_October_2026_6d492b32f7.pdf"),
+    "abakkus-insights": ("https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-215/", "https://insights.abakkusinvest.com/abakkus-press-release-launch/"),
+    "ambit-newsletter": ("https://www.ambit.co/newsletter/newsletter-december-2026/", "https://www.ambit.co/newsletter/?page=2"),
+    "hdfc-mf-market-review": ("https://www.hdfcfund.com/learn/macros-markets-more/market-review/market-review-december-2026", "https://www.hdfcfund.com/learn/macros-markets-more/hdfc-mf-yearbook/hdfc-mf-yearbook-2026"),
     "icicipru-mf-outlook": ("https://www.icicipruamc.com/blob/knowledgecentre/general-material/market-outlook/monthly/Equity%20Market%20Outlook%20for%20Oct%202026.pdf", "https://www.icicipruamc.com/blob/knowledgecentre/factsheet/x.pdf"),
     "nippon-mf-outlook": ("https://mf.nipponindiaim.com/LearnAndInvest/MarketOutlook/September-2026/Equity-Market-Outlook.html", "https://mf.nipponindiaim.com/LearnAndInvest/Other/x.html"),
     "kotak-mf-outlook": ("https://www.kotakmf.com/Information/blogs/monthly-market-outlook-by-mr-nilesh-shah-india-an-oasis-in-global-desert", "https://www.kotakmf.com/Information/blogs/what-is-sip"),
@@ -51,7 +57,7 @@ class SourceList(unittest.TestCase):
 
     def test_every_category_is_covered(self):
         cats = {s["category"] for s in self.sources.values()}
-        self.assertEqual(cats, {"us", "india", "india_mf"})
+        self.assertEqual(cats, {"us", "india", "india_mf", "india_pms"})
 
     def test_urls_are_https(self):
         for s in self.sources.values():

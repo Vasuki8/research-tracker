@@ -32,6 +32,7 @@ class Fetcher:
         self.default_delay = default_delay
         self._sleep = sleep
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        self._robots_refused: dict[str, int] = {}
         self._last_hit: dict[str, float] = {}
         self.requests = 0
 
@@ -42,6 +43,9 @@ class Fetcher:
 
     def get(self, url: str) -> str:
         if not self.allowed(url):
+            refused = self._robots_refused.get(self._host(url))
+            if refused:
+                raise BlockedByRobots(f"the site refused its robots.txt (HTTP {refused}), which rules out the whole site")
             raise BlockedByRobots(f"robots.txt disallows {url}")
         self._wait_turn(url)
         try:
@@ -72,6 +76,7 @@ class Fetcher:
                 status, body = 0, ""
             if status in (401, 403):
                 rp.disallow_all = True
+                self._robots_refused[host] = status
             elif 200 <= status < 300 and not body.lstrip().lower().startswith(("<!doctype", "<html")):
                 rp.parse(body.splitlines())
             else:

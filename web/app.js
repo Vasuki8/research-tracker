@@ -2,8 +2,8 @@
 (function () {
   "use strict";
 
-  const CATEGORY_LABELS = { us: "US banks & institutions", india: "India institutions", india_mf: "India mutual funds" };
-  const SHORT = { us: "US", india: "India", india_mf: "India MF" };
+  const CATEGORY_LABELS = { us: "US banks & institutions", india: "India institutions", india_mf: "India mutual funds", india_pms: "India PMS managers" };
+  const SHORT = { us: "US", india: "India", india_mf: "India MF", india_pms: "India PMS" };
 
   // The date an item is listed under: its published date, else the day it was first found.
   // Items found on a source's first check with no date have no listing date.

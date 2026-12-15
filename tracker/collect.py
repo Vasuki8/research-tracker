@@ -21,7 +21,7 @@ from .fetch import BlockedByRobots, FetchError, Fetcher
 from .parsers import Entry, parse_feed, parse_links, parse_page_meta, parse_sitemap, parse_text_urls, title_from_url
 
 ROOT = Path(__file__).resolve().parent.parent
-CATEGORIES = {"us": "US banks & institutions", "india": "India institutions", "india_mf": "India mutual funds"}
+CATEGORIES = {"us": "US banks & institutions", "india": "India institutions", "india_mf": "India mutual funds", "india_pms": "India PMS managers"}
 TYPES = {"feed", "sitemap", "links"}
 DEFAULTS = {"max_items": 25, "max_age_days": 120, "max_page_fetches": 25, "max_child_sitemaps": 6}
 TRACKING_PARAMS = re.compile(r"^(utm_|gclid|fbclid|mc_|cmp|cid$|sc_|ref$)", re.I)
