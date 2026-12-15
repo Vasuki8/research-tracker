@@ -37,4 +37,4 @@ Add an entry to `sources.json` with `id`, `publisher`, `series`, `category` (`us
 
 ## Hosting
 
-Cloudflare Pages, connected to this repository: build command `python -m tracker.build`, output directory `site`.
+GitHub Pages, published by the Update workflow after each run: https://vasuki8.github.io/research-tracker/

@@ -1,8 +1,8 @@
 name: Update
 
-# Checks every source twice a day, adds new reports to data/, and commits the change. Cloudflare Pages rebuilds the
-# site from each commit (build command: python -m tracker.build, output folder: site). GitHub may start scheduled
-# runs late, sometimes by hours; for a daily list of reports that is acceptable.
+# Checks every source twice a day, adds new reports to data/, commits the change, and publishes the built site to
+# GitHub Pages. GitHub may start scheduled runs late, sometimes by hours; for a daily list of reports that is
+# acceptable.
 
 on:
   schedule:
@@ -20,10 +20,13 @@ on:
       - "tracker/**"
       - "sources.json"
       - "tests/**"
+      - "web/**"
       - ".github/workflows/update.yml"
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: update
@@ -48,8 +51,12 @@ jobs:
           ONLY: ${{ github.event.inputs.only }}
         run: |
           if [ -n "$ONLY" ]; then python -m tracker.collect --only $ONLY; else python -m tracker.collect; fi
-      - name: Build check
+      - name: Build site
         run: python -m tracker.build
+      - name: Upload site for Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
       - name: Source summary
         run: |
           python - <<'PY'
@@ -72,3 +79,14 @@ jobs:
             sleep 5
           done
           exit 1
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
