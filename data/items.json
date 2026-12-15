@@ -1,5 +1,17 @@
 [
  {
+  "id": "6d04a5c85631739b",
+  "title": "discover",
+  "publisher": "Axis Bank",
+  "series": "Economic research",
+  "category": "india",
+  "source": "axis-bank-research",
+  "url": "https://www.axis.bank.in/burgundy-private/india-economics-research-cpi-inflation",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "265ebaa510069107",
   "title": "With record trade deficit in November, India’s CAD set to surpass 3% of GDP in Q3 FY2027; full-year print now seen at 1.4% against earlier estimate of 1%",
   "publisher": "ICRA",
@@ -117,6 +129,18 @@
   "url": "https://www.unionbankofindia.bank.in/pdf/India-Persistent-food-inflation-likely-to-lift-November-CPI-to-Q3-CPI-on-course-to-clock.pdf",
   "date": null,
   "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "bfa1b3eb314f5414",
+  "title": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
+  "publisher": "Federal Reserve Board",
+  "series": "FEDS Notes",
+  "category": "us",
+  "source": "fed-board-feds-notes",
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
   "first_seen": "2026-12-15"
  },
  {
@@ -319,6 +343,18 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7250",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "741276aa66745b29",
+  "title": "Business Checkpoint: Season of mid-sized growth",
+  "publisher": "Bank of America",
+  "series": "Bank of America Institute",
+  "category": "us",
+  "source": "bofa-institute",
+  "url": "https://institute.bankofamerica.com/economic-insights/business-checkpoint-december-2026.html",
   "date": "2026-12-14",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -924,6 +960,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "a9c0f43c5c6f69dc",
+  "title": "PMS Monthly Letter PMS Monthly Letter PMS Monthly Letter Why Is the Market Rising and My Funds Aren't? Sonam Srivastava · 08 Dec 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-december-2026-market-rising-funds-not/",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "3e7cfae6d95b7ace",
   "title": "North Texas high school students hit a high note with research on the economics of Christmas music",
   "publisher": "Federal Reserve Bank of Dallas",
@@ -1112,6 +1160,18 @@
   "source": "rbi-speeches",
   "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1595",
   "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b503d10ea1b42532",
+  "title": "Warren - The Sangam of Three Rivers",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/warren-the-sangam-of-three-rivers",
+  "date": "2026-12-04",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -2712,6 +2772,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d3b0fccf65ba6faa",
+  "title": "Three signs the tide is turning our way",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/three-signs-the-tide-is-turning-our-way",
+  "date": "2026-11-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "8e32e2dba8492789",
   "title": "The Credit Market Lens: In a Slower AI Buildout, Who Captures the Scarcity Premium?",
   "publisher": "PIMCO",
@@ -3660,6 +3732,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c65b84f08aac387c",
+  "title": "State of Indian Markets: Jambavan Moment",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/state-of-indian-markets-jambavan-moment",
+  "date": "2026-11-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "339de3ad693e211a",
   "title": "Your Fed: Decentralized by Design",
   "publisher": "Federal Reserve Bank of St. Louis",
@@ -4536,6 +4620,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "87aee4453c8bb6a2",
+  "title": "The Best Time Feels Like the Worst",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/the-best-time-feels-like-the-worst",
+  "date": "2026-10-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "aa02120dbd618d42",
+  "title": "PMS Monthly Letter PMS Monthly Letter PMS Monthly Letter Braced for a Choppy Market: Why We Moved 30% of Factor and Alpha Funds to Cash Sonam Srivastava · 21 Oct 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-october-2026-choppy-market/",
+  "date": "2026-10-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "ae6fa16bf5231e06",
   "title": "MPC minutes for October reveal a distinctive twist",
   "publisher": "SBI Research",
@@ -4591,6 +4699,18 @@
   "category": "us",
   "source": "fip-philadelphia",
   "url": "https://fedinprint.org/item/fedpwp/103953/original",
+  "date": "2026-10-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "fdc5c6d635d1809b",
+  "title": "SLMP Investor Memo October 2026",
+  "publisher": "SageOne Investment Managers",
+  "series": "SLMP Investor Memo",
+  "category": "india_pms",
+  "source": "sageone-slmp-memo",
+  "url": "https://sageoneinvestments.com/slmp-investor-memo-october-2026/",
   "date": "2026-10-16",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -5131,6 +5251,18 @@
   "category": "us",
   "source": "fip-cleveland",
   "url": "https://fedinprint.org/item/fedcwq/103919/original",
+  "date": "2026-10-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "581dbc5d51ed0775",
+  "title": "Small caps: fertile ground for multi-baggers",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/small-caps-fertile-ground-for-multi-baggers",
   "date": "2026-10-08",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -6120,6 +6252,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "2c9d51cab2a90df8",
+  "title": "Two years of zero returns in the market. What next?",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/two-years-of-zero-returns-in-the-market.-what-next",
+  "date": "2026-09-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "1367baadd9aa6fc6",
   "title": "Testing for Contemporaneous Exogeneity in Linear Time-Series Models",
   "publisher": "Federal Reserve Bank of Atlanta",
@@ -6392,6 +6536,18 @@
   "source": "sbi-research",
   "url": "https://sbi.bank.in/documents/13958/14472/15092026_Ecowrap_20260915.pdf/012c2f17-e75e-dd40-f13b-1fff53cd01f0",
   "date": "2026-09-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "92bfc34d1ae59a17",
+  "title": "De-rating – The other side of alpha",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/de-rating-the-other-side-of-alpha",
+  "date": "2026-09-12",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -6864,6 +7020,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "bdec80cd7f8bd006",
+  "title": "On The Front Foot: Into The Earnings Upcycle",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/on-the-front-foot-into-the-earnings-upcycle",
+  "date": "2026-08-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "ee47d8230eb6e6bf",
   "title": "Can Fiscal, AI, or Monetary News Explain the Rise in r∗?",
   "publisher": "Federal Reserve Bank of San Francisco",
@@ -7020,6 +7188,90 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "b25b54b2692ef93c",
+  "title": "Seven years on : what our mistakes taught us",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/seven-years-on-what-our-mistakes-taught-us",
+  "date": "2026-08-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "feb20f8e1beb847d",
+  "title": "PMS Monthly Letter PMS Monthly Letter PMS Monthly Letter Why This Market Favours Active Over Passive Sonam Srivastava · 18 Jul 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-july-2026-active-vs-passive/",
+  "date": "2026-07-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ecc5b6a4b142089b",
+  "title": "This is the time to be bullish on Indian equities",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/this-is-the-time-to-be-bullish-on-indian-equities",
+  "date": "2026-07-13",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "5816a09eb6b6e3ac",
+  "title": "Manufacturing 2.0 – The Accelerants Arrive",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/manufacturing-2-0-the-accelerantsarrive",
+  "date": "2026-07-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "8bf55611a55e3639",
+  "title": "Quant Multi Factor PMS Monthly Letter Factor & Regime Compass, June 2026: selective risk-on, positioned for the rotation Sonam Srivastava · 22 Jun 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-june-2026-factor-regime-compass/",
+  "date": "2026-06-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b5cede1a73cc8ab6",
+  "title": "Slowly, Then All at Once",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/slowly-then-all-at-once.-_1",
+  "date": "2026-06-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "88940d22983b3988",
+  "title": "FAD FOMO FADE 3 – the global AI frenzy",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/fad-fomo-fade-3-the-global-ai-frenzy",
+  "date": "2026-06-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "34d48f90f623a124",
   "title": "The “multi-bagger” allure",
   "publisher": "Buoyant Capital",
@@ -7029,6 +7281,198 @@
   "url": "https://www.buoyantcap.com/the-multi-bagger-allure/",
   "date": "2026-05-16",
   "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ffd7163aecb1503d",
+  "title": "Should you really diversify globally?",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/should-you-really-diversify-globally",
+  "date": "2026-05-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "e14a79dd23fb78ef",
+  "title": "Quant Momentum PMS Monthly Letter Momentum > Quality: Five Upcycles, One Winner Sonam Srivastava · 27 Apr 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-april-2026-momentum-quality/",
+  "date": "2026-04-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "866f51a0dba8eb8e",
+  "title": "The Smoke is Clearing. Maybe.",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/the-smoke-is-clearing.-maybe",
+  "date": "2026-04-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d6558dda0f36002c",
+  "title": "History’s lesson: build this vintage",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/historys-lesson-build-this-vintage",
+  "date": "2026-04-06",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "fc6bedb2a1fb6a57",
+  "title": "SLMP Investor Memo March 2026",
+  "publisher": "SageOne Investment Managers",
+  "series": "SLMP Investor Memo",
+  "category": "india_pms",
+  "source": "sageone-slmp-memo",
+  "url": "https://sageoneinvestments.com/slmp-investor-memo-march-2026/",
+  "date": "2026-03-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "c53d9aefdee3f10c",
+  "title": "Beyond Narrative: AI - Transformation or Disruption",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/beyond-narrative-ai-transformation-or-disruption",
+  "date": "2026-03-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "be20cd1ab8902077",
+  "title": "Buying Into the Fear",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/buying-into-the-fear",
+  "date": "2026-03-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f9dc42355fa7c9a5",
+  "title": "PMS Monthly Letter PMS Monthly Letter PMS Monthly Letter Navigating the Turbulence: Geopolitical Conflict, Macro Impact and Our Tactical Defense Sonam Srivastava · 05 Mar 2026",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-march-2026/",
+  "date": "2026-03-05",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "8bfcb0b11c63ebb6",
+  "title": "The Green Shoots",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/the-green-shoots",
+  "date": "2026-02-26",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f592cc5caf8a3ed9",
+  "title": "Budget Beyond STT",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/budget-beyond-stt",
+  "date": "2026-02-02",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "74cee94bfe3545ed",
+  "title": "SageOne Investor Memo Jan 2026",
+  "publisher": "SageOne Investment Managers",
+  "series": "Investor Memo (Samit Vartak)",
+  "category": "india_pms",
+  "source": "sageone-memo",
+  "url": "https://sageoneinvestments.com/sageone-investor-memo-jan-2026/",
+  "date": "2026-01-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "307efece4b39bea5",
+  "title": "Reflecting on 2025, Positioning for 2026",
+  "publisher": "Capitalmind",
+  "series": "Investor letters",
+  "category": "india_pms",
+  "source": "capitalmind-letters",
+  "url": "https://wealthub.capitalmind.in/blog/reflecting-on-2025-positioning-for-2026",
+  "date": "2026-01-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d10729d9bb98e5fe",
+  "title": "2026 Outlook – From a Year of Caution to a Year of Opportunity",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/2026-outlook-from-a-year-of-caution-to-a-year-of-opportunity",
+  "date": "2026-01-05",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ef22f955b9808f90",
+  "title": "Market Breadth Market Breadth Market Breadth Are We in a Bear Market? What the Evidence Says Sonam Srivastava · 31 Dec 2025",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-december-2025/",
+  "date": "2025-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "fc1e16d42126e741",
+  "title": "PMS Monthly Letter PMS Monthly Letter PMS Monthly Letter Selective Leadership, Structural Strength: PMS Newsletter, November 2025 Sonam Srivastava · 30 Nov 2025",
+  "publisher": "Wright Research",
+  "series": "PMS monthly letter",
+  "category": "india_pms",
+  "source": "wright-pms-letter",
+  "url": "https://www.wrightresearch.in/blog/pms-newsletter-november-2025/",
+  "date": "2025-11-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b695277b209c420c",
+  "title": "Read more about Global turmoil is not over despite suspension in Trump tariffs (opens PDF in a new tab)",
+  "publisher": "Renaissance Investment Managers",
+  "series": "Monthly newsletter",
+  "category": "india_pms",
+  "source": "renaissance-newsletter",
+  "url": "https://www.renaissanceinvest.in/assets/pdf/newsletter/Renaissance Monthly Newsletter - April 2025.pdf",
+  "date": "2025-04-01",
+  "date_precision": "month",
   "first_seen": "2026-12-15"
  },
  {
