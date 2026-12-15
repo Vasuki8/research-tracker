@@ -1,5 +1,89 @@
 [
  {
+  "id": "265ebaa510069107",
+  "title": "With record trade deficit in November, India’s CAD set to surpass 3% of GDP in Q3 FY2027; full-year print now seen at 1.4% against earlier estimate of 1%",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7252",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b69cb02a1c9f253c",
+  "title": "Where to find value in the U.S. markets",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/how-stock-bond-valuations-changed.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d000203790115096",
+  "title": "Weighted average SGS cut-off eases by 5 bps to 7.96%; spread between 10 year SGS and G-sec (06.94 GS 2036) yield widens to 73 bps from 64 bps",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7254",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "1719b2d4639287c2",
+  "title": "Vanguard Capital Markets Model® forecasts",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f495e8817ed9eb61",
+  "title": "The economy, markets, and our diversified portfolios",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/economy-markets-diversified-portfolios.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "dc3cf6c18e245429",
+  "title": "Professional Forecasters’ Past Performance and the Outlook for 2027",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/professional-forecasters-past-performance-outlook-2027",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "cec63dff5046d0e9",
+  "title": "Pace of domestic wholesale volume growth moderated to 7.2% YoY in November 2026",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7253",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "eba100b846e9d3ea",
   "title": "June 2023 Fixed-Income Markets Outlook by Abhishek Bisen",
   "publisher": "Kotak Mutual Fund",
@@ -9,6 +93,78 @@
   "url": "https://www.kotakmf.com/Information/blogs/whats-in-store-for-fixed-income-markets-monthly-outlook-by-abhishek-bisen",
   "date": null,
   "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b61f3b8bbb85429d",
+  "title": "India: WPI likely remained elevated on low base effect yet saw a fuel-led moderation in Nov’26",
+  "publisher": "Union Bank of India",
+  "series": "Banking and economics research",
+  "category": "india",
+  "source": "union-bank-research",
+  "url": "https://www.unionbankofindia.bank.in/pdf/India-WPI-likely-remained-elevated-on-low-base-effect-yet-saw-a-fuel-led-moderation-in-Nov26.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "43b4cec15ad7ddce",
+  "title": "India: WPI in Nov’26 stays sticky yet moderates sequentially mainly on cooling energy prices",
+  "publisher": "Union Bank of India",
+  "series": "Banking and economics research",
+  "category": "india",
+  "source": "union-bank-research",
+  "url": "https://www.unionbankofindia.bank.in/pdf/India-WPI-in-Nov26-stays-sticky-yet-moderates-sequentially-mainly-on-cooling-energy-prices.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "bf1436037baf74d1",
+  "title": "India: Persistent food inflation likely to lift November CPI to 6.3%; Q3 CPI on course to clock 6%+",
+  "publisher": "Union Bank of India",
+  "series": "Banking and economics research",
+  "category": "india",
+  "source": "union-bank-research",
+  "url": "https://www.unionbankofindia.bank.in/pdf/India-Persistent-food-inflation-likely-to-lift-November-CPI-to-Q3-CPI-on-course-to-clock.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "60a3f24e7ce0630e",
+  "title": "Bowman, Introductory Remarks",
+  "publisher": "Federal Reserve Board",
+  "series": "Speeches",
+  "category": "us",
+  "source": "fed-board-speeches",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "7cd9f594d9c5f4bb",
+  "title": "A Novel Way to Recover the Equity Term Structure",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Liberty Street Economics",
+  "category": "us",
+  "source": "nyfed-liberty-street",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/a-novel-way-to-recover-the-equity-term-structure/",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "bd7700b2a3be4bd4",
+  "title": "2027 outlook: AI nearing a critical phase",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/2027-outlook-ai-nearing-critical-phase.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
   "first_seen": "2026-12-15"
  },
  {
@@ -67,6 +223,30 @@
   "category": "us",
   "source": "blackrock-weekly",
   "url": "https://www.blackrock.com/gls-download/literature/market-commentary/weekly-investment-commentary-en-us-20261214-the-next-phase-of-the-ai-revolution.pdf",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "4325423ff51ccebd",
+  "title": "The bond fund that helped change how America invests",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/bond-fund-that-helped-change-how-america-invests.html",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "844c3261ced43c1f",
+  "title": "The Credit Market Lens: A Record Year of Supply Hasn’t Drained Liquidity",
+  "publisher": "PIMCO",
+  "series": "Insights",
+  "category": "us",
+  "source": "pimco-insights",
+  "url": "https://www.pimco.com/us/en/insights/the-credit-market-lens-a-record-year-of-supply-hasnt-drained-liquidity",
   "date": "2026-12-14",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -156,6 +336,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "fc3e5debb2e90cf6",
+  "title": "RESILIENT US ECONOMY:THE DICHOTOMY OF FED ACTION",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/Ecowrap_20261214.pdf/1e731ce3-e148-df11-4108-39ca45502dc6",
+  "date": "2026-12-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "367a9f015ddb1789",
   "title": "What Businesses Are Saying: Challenges for 2027 Loom Over a Steady Year's End",
   "publisher": "Federal Reserve Bank of Richmond",
@@ -199,6 +391,18 @@
   "category": "us",
   "source": "fip-dallas",
   "url": "https://fedinprint.org/item/feddwp/104221/original",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2f619bd28f143c8f",
+  "title": "Staying the course during a government shutdown",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/staying-the-course-during-a-government-shutdown.html",
   "date": "2026-12-11",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -396,6 +600,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "824b4e9ce0ad1279",
+  "title": "Why the Fed can succeed with fewer rate hikes",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "2cbfe9713c5c3533",
   "title": "What This Year Taught Us",
   "publisher": "Bank of America",
@@ -403,6 +619,18 @@
   "category": "us",
   "source": "merrill-cmo",
   "url": "https://www.ml.com/capital-market-outlook/capital-market-outlook-dec-7-2026.html",
+  "date": "2026-12-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2adb71d96f8a3e9e",
+  "title": "Want to prepare for AI? Automate your own job",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/prepare-for-ai-automate-your-own-job.html",
   "date": "2026-12-10",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -643,6 +871,18 @@
   "category": "india",
   "source": "crisil-insights",
   "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/wired-for-growth.html",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "a77c773ce4802932",
+  "title": "What Ted Seides learned from 500 top investors",
+  "publisher": "Vanguard",
+  "series": "Insights and economic outlook",
+  "category": "us",
+  "source": "vanguard-insights",
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-seven.html",
   "date": "2026-12-08",
   "date_precision": "day",
   "first_seen": "2026-12-15"

@@ -2,8 +2,8 @@
  "fed-board-feds-notes": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 15,
   "new": 0,
   "seconds": 2.1,
@@ -12,18 +12,18 @@
  "fed-board-speeches": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 15,
-  "new": 0,
+  "new": 1,
   "seconds": 2.0,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "fed-board-beige-book": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 2,
   "new": 0,
   "seconds": 2.1,
@@ -32,18 +32,18 @@
  "nyfed-liberty-street": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 0,
+  "new": 1,
   "seconds": 2.1,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "fip-newyork": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
   "seconds": 10.4,
@@ -52,8 +52,8 @@
  "sffed-economic-letter": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 10,
   "new": 0,
   "seconds": 2.2,
@@ -62,8 +62,8 @@
  "fip-sanfrancisco": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 20,
   "new": 0,
   "seconds": 7.7,
@@ -72,78 +72,78 @@
  "stlfed-on-the-economy": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 0,
-  "seconds": 2.1,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "new": 1,
+  "seconds": 3.0,
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "fip-stlouis": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
-  "seconds": 8.0,
+  "seconds": 7.0,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-chicago": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 9,
   "new": 0,
-  "seconds": 10.0,
+  "seconds": 10.1,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-cleveland": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
-  "seconds": 9.9,
+  "seconds": 9.8,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-dallas": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
-  "seconds": 10.1,
+  "seconds": 10.2,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-atlanta": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 11,
   "new": 0,
-  "seconds": 10.0,
+  "seconds": 11.1,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-richmond": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
-  "seconds": 10.1,
+  "seconds": 8.8,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-kansascity": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
   "seconds": 9.9,
@@ -152,28 +152,28 @@
  "fip-minneapolis": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 12,
   "new": 0,
-  "seconds": 9.9,
+  "seconds": 10.0,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-philadelphia": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
-  "seconds": 9.9,
+  "seconds": 10.0,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "fip-boston": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 17,
   "new": 0,
   "seconds": 10.1,
@@ -182,13 +182,13 @@
  "morgan-stanley-insights": {
   "state": "error",
   "error": "FetchError: TimeoutError: The read operation timed out for https://www.morganstanley.com/sitemap.xml",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "bofa-institute": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
   "seconds": 2.2,
@@ -197,48 +197,48 @@
  "merrill-cmo": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 12,
   "new": 0,
-  "seconds": 2.2,
+  "seconds": 2.3,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "wells-fargo-economics": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 4,
   "new": 0,
-  "seconds": 2.2,
+  "seconds": 2.1,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "blackrock-weekly": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 1,
   "new": 0,
-  "seconds": 5.4,
+  "seconds": 2.3,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "vanguard-insights": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 0,
-  "seconds": 2.1,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "new": 9,
+  "seconds": 20.1,
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "schwab-commentary": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 0,
   "new": 0,
   "seconds": 2.0
@@ -246,125 +246,129 @@
  "pimco-insights": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 0,
-  "seconds": 2.3,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "new": 1,
+  "seconds": 4.6,
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "rbi-press-releases": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 0,
   "new": 0,
-  "seconds": 0.5
+  "seconds": 0.8
  },
  "rbi-speeches": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 10,
   "new": 0,
-  "seconds": 2.5,
+  "seconds": 3.0,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "bob-thematic": {
-  "state": "error",
-  "error": "FetchError: HTTP 504 for https://bankofbaroda.bank.in/economic-scenario/thematic-reports",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:37:31+00:00",
+  "state": "ok",
+  "error": "",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 17,
-  "new": 17,
-  "seconds": 47.3,
+  "new": 0,
+  "seconds": 35.6,
   "last_new": "2026-12-15T06:37:31+00:00"
  },
  "bob-monthly": {
-  "state": "error",
-  "error": "FetchError: URLError: <urlopen error timed out> for https://bankofbaroda.bank.in/economic-scenario/monthly",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:37:31+00:00",
+  "state": "ok",
+  "error": "",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 25,
-  "seconds": 8.6,
+  "new": 0,
+  "seconds": 9.9,
   "last_new": "2026-12-15T06:37:31+00:00"
  },
  "crisil-insights": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 5,
   "new": 0,
-  "seconds": 4.3,
+  "seconds": 4.0,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "icra-research": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
-  "found": 15,
-  "new": 0,
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
+  "found": 17,
+  "new": 3,
   "seconds": 3.5,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "union-bank-research": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 30,
-  "new": 0,
-  "seconds": 4.5,
-  "last_new": "2026-12-15T06:21:53+00:00"
+  "new": 3,
+  "seconds": 6.2,
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "axis-bank-research": {
-  "state": "error",
-  "error": "FetchError: TimeoutError: The read operation timed out for https://www.axis.bank.in/burgundy-private/our-insights",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "state": "ok",
+  "error": "",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
+  "found": 0,
+  "new": 0,
+  "seconds": 2.8
  },
  "hdfc-mf-market-review": {
   "state": "disabled",
   "error": "robots.txt disallows https://www.hdfcfund.com/learn/macros-markets-more/market-review",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "icicipru-mf-outlook": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 4,
   "new": 0,
-  "seconds": 3.5,
+  "seconds": 3.4,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "nippon-mf-outlook": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 2,
   "new": 0,
-  "seconds": 3.6,
+  "seconds": 3.8,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "ppfas-outreach": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 2,
   "new": 0,
-  "seconds": 4.5,
+  "seconds": 4.8,
   "last_new": "2026-12-15T06:21:53+00:00"
  },
  "goldman-insights": {
   "state": "disabled",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "jpm-am-market-insights": {
   "ignored": [
@@ -377,18 +381,18 @@
   ],
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 1,
-  "seconds": 8.1,
+  "new": 0,
+  "seconds": 4.1,
   "last_new": "2026-12-15T06:51:36+00:00"
  },
  "citi-insights": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
   "new": 0,
   "seconds": 2.2,
@@ -397,31 +401,31 @@
  "rbi-publications": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 9,
   "new": 0,
-  "seconds": 3.5,
+  "seconds": 3.3,
   "last_new": "2026-12-15T06:37:31+00:00"
  },
  "sbi-research": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 25,
-  "new": 0,
+  "new": 1,
   "seconds": 3.8,
-  "last_new": "2026-12-15T06:37:31+00:00"
+  "last_new": "2026-12-15T14:02:22+00:00"
  },
  "icici-bank-erg": {
   "state": "disabled",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "kotak-securities": {
-  "state": "ok",
-  "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
+  "state": "blocked",
+  "error": "robots.txt disallows https://www.kotakneo.com/fundamental-research-report/stock-recommendation-reports/",
+  "checked": "2026-12-15T14:02:22+00:00",
   "last_ok": "2026-12-15T06:51:36+00:00",
   "found": 4,
   "new": 0,
@@ -430,51 +434,51 @@
  },
  "sebi-working-papers": {
   "state": "disabled",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "dea-monthly-review": {
   "state": "disabled",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "kotak-mf-outlook": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 6,
-  "new": 1,
-  "seconds": 5.2,
+  "new": 0,
+  "seconds": 2.4,
   "last_new": "2026-12-15T06:51:36+00:00"
  },
  "uti-mf-blogs": {
   "state": "disabled",
-  "checked": "2026-12-15T06:51:36+00:00"
+  "checked": "2026-12-15T14:02:22+00:00"
  },
  "dsp-mf-netra": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 4,
   "new": 0,
-  "seconds": 2.9,
+  "seconds": 2.8,
   "last_new": "2026-12-15T06:37:31+00:00"
  },
  "motilal-mf-outlook": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 4,
   "new": 0,
-  "seconds": 2.0,
+  "seconds": 2.1,
   "last_new": "2026-12-15T06:37:31+00:00"
  },
  "tata-mf-house-view": {
   "state": "ok",
   "error": "",
-  "checked": "2026-12-15T06:51:36+00:00",
-  "last_ok": "2026-12-15T06:51:36+00:00",
+  "checked": "2026-12-15T14:02:22+00:00",
+  "last_ok": "2026-12-15T14:02:22+00:00",
   "found": 1,
   "new": 0,
   "seconds": 2.9,
