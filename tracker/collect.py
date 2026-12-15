@@ -146,6 +146,14 @@ def title_key(publisher: str, title: str) -> str:
     return publisher.lower() + "|" + re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
 
 
+def passes_title_filters(source: dict, title: str) -> bool:
+    if source.get("title_include") and not re.search(source["title_include"], title, re.I):
+        return False
+    if source.get("title_exclude") and re.search(source["title_exclude"], title, re.I):
+        return False
+    return True
+
+
 def select(source: dict, entries: list[Entry], today: date) -> list[Entry]:
     """Apply title filters and the age limit, then keep the newest max_items."""
     inc = re.compile(source["title_include"], re.I) if source.get("title_include") else None
@@ -249,6 +257,10 @@ def run(sources: list[dict], data_dir: Path, fetcher: Fetcher, now: datetime | N
                 enrich(source, e, fetcher)
                 if issue_date:
                     e.date, e.date_precision = issue_date, "day"
+                # The page's own title can fail a title filter that the link's words passed.
+                if not passes_title_filters(source, make_title(source, e)):
+                    ignored.append(iid)
+                    continue
                 # The page's own date may be older than the age limit.
                 cutoff = today - timedelta(days=source.get("max_age_days", DEFAULTS["max_age_days"]))
                 if e.date and e.date < cutoff:
@@ -296,6 +308,10 @@ def run(sources: list[dict], data_dir: Path, fetcher: Fetcher, now: datetime | N
                     if e.date and not it.get("date"):
                         it["date"], it["date_precision"] = e.date.isoformat(), "day"
 
+        for iid_, it in list(by_id.items()):
+            if it.get("source") == sid and not passes_title_filters(source, it["title"]):
+                del by_id[iid_]
+                ignored.append(iid_)
         if ignored:
             st["ignored"] = ignored[-500:]
         st.update({

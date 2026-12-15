@@ -151,6 +151,17 @@ class Run(unittest.TestCase):
         self.assertEqual(len({it["id"] for it in self.items()}), 2)
 
 
+    def test_title_filter_applies_to_the_page_title(self):
+        srcs = [dict(sources()[1], title_exclude=r"\b2023\b", max_page_fetches=5)]
+        p = pages()
+        p["https://s.com/insights/beta"] = '<head><title>June 2023 outlook</title></head>'
+        run(srcs, self.dir, FakeFetcher(p), now=NOW)
+        self.assertEqual([it["title"] for it in self.items()], ["Alpha outlook"])
+        f2 = FakeFetcher(p)
+        run(srcs, self.dir, f2, now=NOW)
+        self.assertNotIn("https://s.com/insights/beta", f2.calls)
+
+
 class Helpers(unittest.TestCase):
     def test_normalize_url(self):
         self.assertEqual(normalize_url("HTTPS://X.com/a/?utm_source=x&id=3#frag"), "https://x.com/a?id=3")

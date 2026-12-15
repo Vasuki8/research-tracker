@@ -106,7 +106,7 @@
 
   function renderPublishers() {
     const sel = $("publisher");
-    const names = [...new Set(state.sources.filter((s) => !filters.category || s.category === filters.category).map((s) => s.publisher))].sort();
+    const names = [...new Set(state.items.filter((it) => !filters.category || it.category === filters.category).map((it) => it.publisher))].sort();
     if (filters.publisher && !names.includes(filters.publisher)) filters.publisher = "";
     sel.textContent = "";
     sel.append(el("option", { value: "", text: "All publishers" }));
