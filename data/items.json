@@ -972,6 +972,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "82ed8024b36fd371",
+  "title": "What We Are Seeing (WWAS) 1.215",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-215/",
+  "date": "2026-12-07",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "a4d955ddef53d403",
   "title": "The Fed Meeting and the Implications of a Too-Hawkish Tilt",
   "publisher": "J.P. Morgan Asset Management",
@@ -2232,6 +2244,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c67721b5cf61a524",
+  "title": "What We Are Seeing (WWAS) 1.214",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-214/",
+  "date": "2026-11-20",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "1499fc31cfc7404a",
   "title": "What Should Investors Expect an Active Fixed Income Manager to Deliver?",
   "publisher": "PIMCO",
@@ -2719,6 +2743,18 @@
   "category": "us",
   "source": "citi-insights",
   "url": "https://www.citigroup.com/global/insights/markets-edition-writing-on-the-waller-fed-hawks-are-back-in-town",
+  "date": "2026-11-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "c956d2e86bd7228b",
+  "title": "Marcellus Portfolio Update and Insights Nov 26",
+  "publisher": "Marcellus Investment Managers",
+  "series": "Newsletters",
+  "category": "india_pms",
+  "source": "marcellus-newsletter",
+  "url": "https://marcellus.in/newsletter/marcellus-erudite/portfolio-snapshot-for-oct-26/",
   "date": "2026-11-17",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -3636,6 +3672,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "5334bdf349fca5dd",
+  "title": "What We Are Seeing (WWAS) 1.213",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-213/",
+  "date": "2026-11-06",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "6cdac779480ea280",
   "title": "The New Normal: Low Employment Growth in the U.S. Labor Market",
   "publisher": "Federal Reserve Bank of Philadelphia",
@@ -3932,6 +3980,18 @@
   "source": "fip-richmond",
   "url": "https://fedinprint.org/item/r00001/104014",
   "date": "2026-11-03",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b97e24dc2390b318",
+  "title": "Valuation perspective, 2 Nov 2026",
+  "publisher": "ICICI Prudential Mutual Fund",
+  "series": "IPRU Insights and Valuation Perspective",
+  "category": "india_mf",
+  "source": "icicipru-mf-insights",
+  "url": "https://www.icicipruamc.com/blob/knowledgecentre/general-material/Valuation%20Perspective/valuation-perspective.pdf",
+  "date": "2026-11-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -4428,6 +4488,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "c500a07211389cb4",
+  "title": "What We Are Seeing (WWAS) 1.212",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-212/",
+  "date": "2026-10-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "32116a2d1f1236d6",
   "title": "FROM DIVERGENCE TO CONVERGENCE IN RBI POLICY COMMUNICATION",
   "publisher": "SBI Research",
@@ -4651,6 +4723,18 @@
   "category": "us",
   "source": "fip-richmond",
   "url": "https://fedinprint.org/item/r00001/103962",
+  "date": "2026-10-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "af24e9e0dc5a584a",
+  "title": "Marcellus Portfolio Updates & Insights – October 2026",
+  "publisher": "Marcellus Investment Managers",
+  "series": "Newsletters",
+  "category": "india_pms",
+  "source": "marcellus-newsletter",
+  "url": "https://marcellus.in/newsletter/marcellus-erudite/marcellus-portfolio-updates-insights-october-2026/",
   "date": "2026-10-15",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -4952,6 +5036,18 @@
   "source": "sbi-research",
   "url": "https://sbi.bank.in/documents/13958/14472/13102026_Ecowrap_20261012_CPI.pdf/f280c250-f70f-7fe9-25f1-d246a5f4c0eb",
   "date": "2026-10-12",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "8fb38ce6c5c424c9",
+  "title": "What We Are Seeing (WWAS) 1.211",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-211-2/",
+  "date": "2026-10-09",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -5275,6 +5371,18 @@
   "category": "us",
   "source": "sffed-economic-letter",
   "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/10/what-do-financial-officers-predict-for-labor-market/",
+  "date": "2026-10-05",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "9598f92aae1866ef",
+  "title": "Month Gone By: September 2026",
+  "publisher": "ICICI Prudential Mutual Fund",
+  "series": "Month Gone By",
+  "category": "india_mf",
+  "source": "icicipru-mf-month-gone-by",
+  "url": "https://www.icicipruamc.com/blob/knowledgecentre/story-mania/month-gone-by/September%202026.pdf",
   "date": "2026-10-05",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -5916,6 +6024,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "f59ae5e87a9d7aa1",
+  "title": "What We Are Seeing (WWAS) 1.210",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-210/",
+  "date": "2026-09-25",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "816d04eb97ef1432",
   "title": "Nowcasting with Mixed Frequency Principal Components When Not All Months Are the Same",
   "publisher": "Federal Reserve Bank of Atlanta",
@@ -6276,6 +6396,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d7ba61c55dc84831",
+  "title": "What We Are Seeing (WWAS) 1.209",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-209/",
+  "date": "2026-09-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "9b062827b5e42c76",
   "title": "FIRST RATE HIKE OF 25 BPS IN OCTOBER 2026",
   "publisher": "SBI Research",
@@ -6300,6 +6432,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "3a35c1c195f707bb",
+  "title": "Marcellus Portfolio Updates & Insights – September 2026",
+  "publisher": "Marcellus Investment Managers",
+  "series": "Newsletters",
+  "category": "india_pms",
+  "source": "marcellus-newsletter",
+  "url": "https://marcellus.in/newsletter/marcellus-erudite/marcellus-portfolio-updates-insights-september-2026/",
+  "date": "2026-09-10",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "1939c3d8c574890b",
   "title": "Fixed Income Outlook for Sep 2026",
   "publisher": "ICICI Prudential Mutual Fund",
@@ -6320,6 +6464,18 @@
   "source": "sbi-research",
   "url": "https://sbi.bank.in/documents/13958/14472/08092026_Ecowrap_20260908.pdf/df425c5e-f5f5-e43c-bf64-48207b2b45fc",
   "date": "2026-09-08",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "486e727177ae0762",
+  "title": "Month Gone By: August 2026",
+  "publisher": "ICICI Prudential Mutual Fund",
+  "series": "Month Gone By",
+  "category": "india_mf",
+  "source": "icicipru-mf-month-gone-by",
+  "url": "https://www.icicipruamc.com/blob/knowledgecentre/story-mania/month-gone-by/August%202026.pdf",
+  "date": "2026-09-07",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -6415,6 +6571,18 @@
   "category": "us",
   "source": "fip-richmond",
   "url": "https://fedinprint.org/item/r00001/103734",
+  "date": "2026-09-03",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d7691d7bc128fda8",
+  "title": "IPRU INSIGHTS Issue 05, 2026",
+  "publisher": "ICICI Prudential Mutual Fund",
+  "series": "IPRU Insights and Valuation Perspective",
+  "category": "india_mf",
+  "source": "icicipru-mf-insights",
+  "url": "https://www.icicipruamc.com/blob/knowledgecentre/ipru-insights/IPRU%20INSIGHTS_Issue%2005,%202026.pdf",
   "date": "2026-09-03",
   "date_precision": "day",
   "first_seen": "2026-12-15"
@@ -6612,6 +6780,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "25cc2f541f29dda2",
+  "title": "Competitive moats: Inside the factory vs. outside",
+  "publisher": "Buoyant Capital",
+  "series": "Memos",
+  "category": "india_pms",
+  "source": "buoyant-memos",
+  "url": "https://www.buoyantcap.com/competitive-moats-inside-the-factory-vs-outside/",
+  "date": "2026-08-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "bc4b781322fc4554",
   "title": "Bank Capital and Deposit Insurance",
   "publisher": "Federal Reserve Bank of Kansas City",
@@ -6632,6 +6812,18 @@
   "source": "fip-kansascity",
   "url": "https://fedinprint.org/item/fedkrw/103722/original",
   "date": "2026-08-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "77e8771f893aac18",
+  "title": "What We Are Seeing (WWAS) 1.208",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-206-3/",
+  "date": "2026-08-28",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
@@ -6824,6 +7016,18 @@
   "source": "fip-sanfrancisco",
   "url": "https://fedinprint.org/item/fedfel/103655",
   "date": "2026-08-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "34d48f90f623a124",
+  "title": "The “multi-bagger” allure",
+  "publisher": "Buoyant Capital",
+  "series": "Memos",
+  "category": "india_pms",
+  "source": "buoyant-memos",
+  "url": "https://www.buoyantcap.com/the-multi-bagger-allure/",
+  "date": "2026-05-16",
   "date_precision": "day",
   "first_seen": "2026-12-15"
  },
