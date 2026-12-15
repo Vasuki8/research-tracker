@@ -44,7 +44,14 @@ class Fetcher:
         if not self.allowed(url):
             raise BlockedByRobots(f"robots.txt disallows {url}")
         self._wait_turn(url)
-        status, body = self._get(url)
+        try:
+            status, body = self._get(url)
+        except FetchError as e:
+            if "timed out" not in str(e).lower():
+                raise
+            # Large sitemaps and slow sites: one more try with double the time.
+            self._sleep(self._delay_for(url))
+            status, body = self._get(url, timeout=TIMEOUT * 2)
         if status >= 400:
             raise FetchError(f"HTTP {status} for {url}")
         return body
@@ -92,7 +99,7 @@ class Fetcher:
                 self._sleep(wait)
         self._last_hit[host] = time.monotonic()
 
-    def _get(self, url: str) -> tuple[int, str]:
+    def _get(self, url: str, timeout: float = TIMEOUT) -> tuple[int, str]:
         self.requests += 1
         req = urllib.request.Request(
             url,
@@ -104,7 +111,7 @@ class Fetcher:
             },
         )
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read(MAX_BYTES + 1)
                 status = resp.status
                 enc = resp.headers.get("Content-Encoding", "")

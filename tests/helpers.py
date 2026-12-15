@@ -12,13 +12,15 @@ class FakeFetcher(Fetcher):
             self.pages[host.rstrip("/") + "/robots.txt"] = body
         self.calls: list[str] = []
 
-    def _get(self, url):
+    def _get(self, url, timeout=30):
         self.calls.append(url)
         body = self.pages.get(url)
         if body is None:
             return 404, ""
         if isinstance(body, int):
             return body, ""
+        if isinstance(body, list):  # a sequence of responses, one per request
+            body = body.pop(0) if len(body) > 1 else body[0]
         if isinstance(body, Exception):
             raise body
         return 200, body

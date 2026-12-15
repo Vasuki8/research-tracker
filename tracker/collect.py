@@ -16,13 +16,14 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from .dates import date_from_url
 from .fetch import BlockedByRobots, FetchError, Fetcher
 from .parsers import Entry, parse_feed, parse_links, parse_page_meta, parse_sitemap, parse_text_urls, title_from_url
 
 ROOT = Path(__file__).resolve().parent.parent
 CATEGORIES = {"us": "US banks & institutions", "india": "India institutions", "india_mf": "India mutual funds"}
 TYPES = {"feed", "sitemap", "links"}
-DEFAULTS = {"max_items": 25, "max_age_days": 120, "max_page_fetches": 12, "max_child_sitemaps": 6}
+DEFAULTS = {"max_items": 25, "max_age_days": 120, "max_page_fetches": 25, "max_child_sitemaps": 6}
 TRACKING_PARAMS = re.compile(r"^(utm_|gclid|fbclid|mc_|cmp|cid$|sc_|ref$)", re.I)
 
 
@@ -34,8 +35,10 @@ def normalize_url(url: str) -> str:
     return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), path, urlencode(query), ""))
 
 
-def item_id(url: str) -> str:
-    return hashlib.sha1(normalize_url(url).encode()).hexdigest()[:16]
+def item_id(url: str, issue: date | None = None) -> str:
+    """A stable id from the link; an issue date tells apart the issues of a page that keeps one address."""
+    key = normalize_url(url) + (f" {issue.isoformat()}" if issue else "")
+    return hashlib.sha1(key.encode()).hexdigest()[:16]
 
 
 def load_sources(path: Path) -> list[dict]:
@@ -55,7 +58,7 @@ def load_sources(path: Path) -> list[dict]:
             raise ValueError(f"source {s['id']} has unknown type {s['type']}")
         if s["type"] in ("sitemap", "links") and not s.get("pattern"):
             raise ValueError(f"source {s['id']} ({s['type']}) needs a pattern")
-        for key in ("pattern", "title_include", "title_exclude"):
+        for key in ("pattern", "title_include", "title_exclude", "url_exclude", "title_strip", "title_regex", "evergreen_pattern"):
             if s.get(key):
                 re.compile(s[key])
     return sources
@@ -76,7 +79,21 @@ def write_json(path: Path, data) -> None:
 
 # ---- one source ------------------------------------------------------------------------------------------------
 def gather(source: dict, fetcher: Fetcher) -> list[Entry]:
-    """Fetch and parse one source into entries (before filtering)."""
+    """Fetch and parse one source into entries (before filtering), applying its URL options."""
+    entries = _gather(source, fetcher)
+    if source.get("url_exclude"):
+        rx = re.compile(source["url_exclude"])
+        entries = [e for e in entries if not rx.search(e.url)]
+    if source.get("drop_query"):
+        for e in entries:
+            e.url = urlunsplit(urlsplit(e.url)._replace(query="", fragment=""))
+    for e in entries:
+        if e.date is None:
+            e.date, e.date_precision = date_from_url(e.url)
+    return entries
+
+
+def _gather(source: dict, fetcher: Fetcher) -> list[Entry]:
     kind, url = source["type"], source["url"]
     if kind == "feed":
         entries = parse_feed(fetcher.get(url), url)
@@ -117,6 +134,8 @@ def make_title(source: dict, entry: Entry) -> str:
         title = source["title_template"].format(date=entry.date)
     if not title:
         title = title_from_url(entry.url)
+    if source.get("title_strip"):
+        title = re.sub(source["title_strip"], "", title).strip() or title
     prefix = source.get("title_prefix")
     if prefix and not title.lower().startswith(prefix.lower()):
         title = f"{prefix}{title}"
@@ -170,9 +189,8 @@ def enrich(source: dict, entry: Entry, fetcher: Fetcher) -> None:
     except FetchError:
         return
     title, published = parse_page_meta(page)
-    suffix = source.get("title_strip")
-    if title and suffix:
-        title = re.sub(suffix, "", title).strip()
+    if title and source.get("title_strip"):
+        title = re.sub(source["title_strip"], "", title).strip()
     if title:
         entry.title = title
     if published and not source.get("ignore_page_date"):
@@ -216,8 +234,12 @@ def run(sources: list[dict], data_dir: Path, fetcher: Fetcher, now: datetime | N
         budget = source.get("max_page_fetches", DEFAULTS["max_page_fetches"])
         ignored: list[str] = st.get("ignored", [])
         wants_pages = source["type"] == "sitemap" and source.get("fetch_titles", True)
+        evergreen = re.compile(source["evergreen_pattern"]) if source.get("evergreen_pattern") else None
         for e in entries:
-            iid = item_id(e.url)
+            # A page that keeps one address and is replaced each issue (e.g. a weekly recap): each issue, told
+            # apart by the sitemap's date, is its own item.
+            issue_date = e.date if (evergreen and e.date and evergreen.search(e.url)) else None
+            iid = item_id(e.url, issue_date)
             if iid in by_id or iid in ignored:
                 continue
             enriched = False
@@ -225,12 +247,16 @@ def run(sources: list[dict], data_dir: Path, fetcher: Fetcher, now: datetime | N
                 fetches += 1
                 enriched = True
                 enrich(source, e, fetcher)
+                if issue_date:
+                    e.date, e.date_precision = issue_date, "day"
                 # The page's own date may be older than the age limit.
                 cutoff = today - timedelta(days=source.get("max_age_days", DEFAULTS["max_age_days"]))
                 if e.date and e.date < cutoff:
                     ignored.append(iid)  # don't read this page again on later runs
                     continue
             title = make_title(source, e)
+            if issue_date:
+                title = f"{title}, {issue_date.day} {issue_date:%b %Y}"
             key = title_key(source["publisher"], title)
             if key in titles_seen:
                 # The same report reached through two of the publisher's sources (e.g. a feed and Fed in Print).

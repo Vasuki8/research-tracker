@@ -36,3 +36,16 @@ class Robots(unittest.TestCase):
         f = FakeFetcher({"https://g.com/x": 500})
         with self.assertRaises(FetchError):
             f.get("https://g.com/x")
+
+
+class Retry(unittest.TestCase):
+    def test_timeout_is_retried_once(self):
+        f = FakeFetcher({"https://g.com/big.xml": [FetchError("timed out"), "<urlset/>"]})
+        self.assertEqual(f.get("https://g.com/big.xml"), "<urlset/>")
+        self.assertEqual(f.calls.count("https://g.com/big.xml"), 2)
+
+    def test_other_errors_are_not_retried(self):
+        f = FakeFetcher({"https://g.com/x": [FetchError("connection reset"), "ok"]})
+        with self.assertRaises(FetchError):
+            f.get("https://g.com/x")
+        self.assertEqual(f.calls.count("https://g.com/x"), 1)

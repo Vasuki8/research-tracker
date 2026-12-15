@@ -121,6 +121,36 @@ class Run(unittest.TestCase):
         self.assertNotIn("https://s.com/insights/beta", f2.calls)
 
 
+    def test_url_options_and_dates_from_urls(self):
+        listing = """<ul>
+<li><a href="/r/outlook-november-2026.pdf?t=1">November outlook</a></li>
+<li><a href="/r/outlook-november-2026.pdf?t=2">November outlook</a></li>
+<li><a href="/r/hub">All research</a></li>
+<li><a href="/r/outlook-march-2024.pdf">March outlook</a></li></ul>"""
+        srcs = [{"id": "u", "publisher": "U", "category": "india", "type": "links", "url": "https://u.in/list",
+                 "pattern": r"/r/", "url_exclude": r"/r/hub$", "drop_query": True}]
+        run(srcs, self.dir, FakeFetcher({"https://u.in/list": listing}), now=NOW)
+        items = self.items()
+        # The query is dropped, so both links are one report; the hub page is excluded; the 2024 one is too old.
+        self.assertEqual([(it["url"], it["date"], it["date_precision"]) for it in items],
+                         [("https://u.in/r/outlook-november-2026.pdf", "2026-11-01", "month")])
+
+    def test_page_with_fixed_address_is_listed_once_per_issue(self):
+        srcs = [{"id": "e", "publisher": "E", "category": "us", "type": "sitemap", "url": "https://e.com/sitemap.xml",
+                 "pattern": r"/updates/", "evergreen_pattern": r"/updates/weekly-recap$"}]
+        smap = '<urlset><url><loc>https://e.com/updates/weekly-recap</loc><lastmod>{}</lastmod></url></urlset>'
+        page = {"https://e.com/updates/weekly-recap": "<head><title>Weekly Recap</title></head>"}
+        f1 = FakeFetcher(dict(page, **{"https://e.com/sitemap.xml": smap.format("2026-12-07")}))
+        run(srcs, self.dir, f1, now=NOW)
+        f2 = FakeFetcher(dict(page, **{"https://e.com/sitemap.xml": smap.format("2026-12-07")}))
+        run(srcs, self.dir, f2, now=NOW)
+        self.assertNotIn("https://e.com/updates/weekly-recap", f2.calls)  # same issue: not read again
+        f3 = FakeFetcher(dict(page, **{"https://e.com/sitemap.xml": smap.format("2026-12-14")}))
+        run(srcs, self.dir, f3, now=NOW)
+        self.assertEqual([it["title"] for it in self.items()], ["Weekly Recap, 14 Dec 2026", "Weekly Recap, 7 Dec 2026"])
+        self.assertEqual(len({it["id"] for it in self.items()}), 2)
+
+
 class Helpers(unittest.TestCase):
     def test_normalize_url(self):
         self.assertEqual(normalize_url("HTTPS://X.com/a/?utm_source=x&id=3#frag"), "https://x.com/a?id=3")
@@ -130,6 +160,10 @@ class Helpers(unittest.TestCase):
         from datetime import date
         self.assertEqual(make_title({"title_template": "Beige Book, {date:%B %Y}", "title_template_always": True},
                                     Entry(url="https://x/beigebook202611-summary.htm", title="Summary", date=date(2026, 11, 1))), "Beige Book, November 2026")
+        # title_strip runs before the prefix, so a stripped word can't take the prefix with it.
+        self.assertEqual(make_title({"title_strip": r"^Read\s+", "title_prefix": "Tata: "}, Entry(url="https://x/a", title="Read House View")), "Tata: House View")
+        self.assertEqual(make_title({"title_regex": r"netra-?([a-z]+)-?(\d{2})\.pdf$", "title_regex_always": True, "title_prefix": "DSP Netra: "},
+                                    Entry(url="https://x/dspnetra-sept-26.pdf", title="Download")), "DSP Netra: Sept 26")
 
     def test_bad_source_config_is_rejected(self):
         bad = Path(tempfile.mkdtemp()) / "s.json"
