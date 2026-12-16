@@ -1,5 +1,17 @@
 [
  {
+  "id": "26c2bdcbe5088e43",
+  "title": "The Hidden Inflation in Homeowners Insurance",
+  "publisher": "Federal Reserve Bank of Philadelphia",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-philadelphia",
+  "url": "https://fedinprint.org/item/fedpwp/104256/original",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "8b45bf789eb50deb",
   "title": "Sustained growth momentum; MTF achieved new highs in December 2026",
   "publisher": "ICRA",
@@ -7,6 +19,18 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7256",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "00842faad394b75a",
+  "title": "Rocky Mountain Businesses’ Outlooks for 2027: More Similar Employment Outcomes Across Firms, But More Disparity in Wage Gains Across Jobs",
+  "publisher": "Federal Reserve Bank of Kansas City",
+  "series": "Economic Bulletin and research",
+  "category": "us",
+  "source": "fip-kansascity",
+  "url": "https://fedinprint.org/item/fedkrm/104257",
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-16"
@@ -36,6 +60,18 @@
   "first_seen": "2026-12-16"
  },
  {
+  "id": "ff8bb7b3b05d9d2d",
+  "title": "How Does the Government's Budget Work?",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedreb/104244",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "ea218a8ea2876ff8",
   "title": "GDP growth projected at 7.3% in FY2027, amid some easing in H2 on account of weak agri output, high inflation, GST cut-related base",
   "publisher": "ICRA",
@@ -55,6 +91,42 @@
   "category": "india",
   "source": "crisil-insights",
   "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/an-adverse-turn.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "45c97c80313e17dd",
+  "title": "COP31 strengthened the framework for climate action, but speed, financing and political consensus are lacking",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7257",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "bdb8f2e26fb2bec3",
+  "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+  "publisher": "Federal Reserve Board",
+  "series": "Speeches",
+  "category": "us",
+  "source": "fed-board-speeches",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "8c2f55b83d132b7c",
+  "title": "AI Exposure and the Rise of Labor Market Pessimism",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Liberty Street Economics",
+  "category": "us",
+  "source": "nyfed-liberty-street",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-16"
@@ -103,6 +175,18 @@
   "category": "us",
   "source": "citi-insights",
   "url": "https://www.citigroup.com/global/insights/citi-markets-edition-crosscurrents-navigating-2027",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "64a1415abfababfa",
+  "title": "Hiring Plans and Wage Trends Point to a Cautious Fifth District Labor Market in 2027",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/r00001/104245",
   "date": "2026-12-15",
   "date_precision": "day",
   "first_seen": "2026-12-16"
@@ -358,6 +442,114 @@
   "date": "2026-12-15",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "208df451eabbc375",
+  "title": "Similar Loans, Different Interest Rates",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104252",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "d4d61b02f08cee6f",
+  "title": "President's Message: The Rooms Driving the Economy",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104247",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "251e23a933a78522",
+  "title": "Opinion: Size Matters: How Are Small Businesses Doing?",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104254",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "8edfb18152c419e2",
+  "title": "Interview with Lars Peter Hansen",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104250",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "55878a1b73e7c3b5",
+  "title": "Federal Reserve: Central Banks and Supply Shocks",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104251",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "e2c2f8de96a791f9",
+  "title": "Features: Understanding Algorithmic Pricing",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104248",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "2f1bd1c0036291d2",
+  "title": "Features: Economic Mobility Across Rural America",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104249",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "6700ab552a4022d0",
+  "title": "District Digest: Data Centers in the Fifth District: Growth, Footprint, and Local Implications",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104246",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "70c60fda221e381b",
+  "title": "At the Richmond Fed: Monitoring Shifts in Trade Policy",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrrf/104253",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
  },
  {
   "id": "53029bc81fefee8c",
