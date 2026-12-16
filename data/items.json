@@ -1,5 +1,65 @@
 [
  {
+  "id": "8b45bf789eb50deb",
+  "title": "Sustained growth momentum; MTF achieved new highs in December 2026",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7256",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "04b7cf8b2e416f36",
+  "title": "Portfolio Snapshot for Dec 26",
+  "publisher": "Marcellus Investment Managers",
+  "series": "Newsletters",
+  "category": "india_pms",
+  "source": "marcellus-newsletter",
+  "url": "https://marcellus.in/newsletter/marcellus-erudite/portfolio-snapshot-for-dec-26/",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "a2a5932528854f76",
+  "title": "India: Rising food inflation keeps Nov’26 CPI inflation elevated above RBI’s tolerance band.",
+  "publisher": "Union Bank of India",
+  "series": "Banking and economics research",
+  "category": "india",
+  "source": "union-bank-research",
+  "url": "https://www.unionbankofindia.bank.in/pdf/India-Rising-food-inflation-keeps-Nov26-CPI-inflation-elevated-above-RBIs-tolerance-band.pdf",
+  "date": null,
+  "date_precision": "",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ea218a8ea2876ff8",
+  "title": "GDP growth projected at 7.3% in FY2027, amid some easing in H2 on account of weak agri output, high inflation, GST cut-related base",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7255",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "e9c4ff1004f2274f",
+  "title": "Crisil Economy First Cut: An adverse turn",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/an-adverse-turn.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "37a86303e3e5bedc",
   "title": "Undiscovered Country",
   "publisher": "Federal Reserve Bank of New York",
@@ -24,6 +84,18 @@
   "first_seen": "2026-12-16"
  },
  {
+  "id": "0875bb6e90d40f6a",
+  "title": "The INDIA-US INTERIM TRADE DEAL Warm Regards,",
+  "publisher": "SBI Research",
+  "series": "Ecowrap and reports",
+  "category": "india",
+  "source": "sbi-research",
+  "url": "https://sbi.bank.in/documents/13958/14472/16122026_India-US_Interim+Trade+Deal_Dec26_SBI+Research.pdf/ab714481-1c70-e189-209b-ad45b89495ae",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "aa770e3c9879e64d",
   "title": "Markets Edition Crosscurrents: Navigating 2027",
   "publisher": "Citi",
@@ -43,6 +115,30 @@
   "category": "us",
   "source": "citi-insights",
   "url": "https://www.citigroup.com/global/insights/global-trustee-and-fiduciary-services-bite-sized-issue-12-december-2026",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "7f47f214d3a08e14",
+  "title": "Global Fixed Income Views 1Q 2027",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/asset-class-views/fixed-income/",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "04e5db6487eb8b53",
+  "title": "Direct lending: Resilient fundamentals, rising dispersion",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/alternatives/direct-lending-resilient-fundamentals-rising-dispersion/",
   "date": "2026-12-15",
   "date_precision": "day",
   "first_seen": "2026-12-16"
@@ -5746,6 +5842,18 @@
   "date": "2026-10-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "153d685e31249c40",
+  "title": "Balance of payment report: Balance of Payment (BOP) moves back to deficit in Oct’26; amid broad-based deterioration",
+  "publisher": "Union Bank of India",
+  "series": "Banking and economics research",
+  "category": "india",
+  "source": "union-bank-research",
+  "url": "https://www.unionbankofindia.bank.in/pdf/Balance-of-Payment-report-October-2026.pdf",
+  "date": "2026-10-01",
+  "date_precision": "month",
+  "first_seen": "2026-12-16"
  },
  {
   "id": "0b81a62883d6ea36",
