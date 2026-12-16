@@ -1,5 +1,89 @@
 [
  {
+  "id": "37a86303e3e5bedc",
+  "title": "Undiscovered Country",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-newyork",
+  "url": "https://fedinprint.org/item/fednsp/104235",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "cdc92406910ce142",
+  "title": "US private equity trends Q3, 2026",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/integral-iq/en/homepage/what-we-think/all-our-thinking/reports/2026/12/us-private-equity-trends-q3-2026.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "aa770e3c9879e64d",
+  "title": "Markets Edition Crosscurrents: Navigating 2027",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-markets-edition-crosscurrents-navigating-2027",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "2cd02715844bd6df",
+  "title": "Global Trustee and Fiduciary Services Bite-Sized Issue 12, December 2026",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/global-trustee-and-fiduciary-services-bite-sized-issue-12-december-2026",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "c535dca4e9133ed0",
+  "title": "Crisil Economy First Cut: Food stays hot",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/food-stays-hot.html",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "4de59144a6ad3911",
+  "title": "Citi Consolidate™ Powered by Infor Nexus™",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-consolidate-powered-infor-nexus",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "05e528f3e97e5a20",
+  "title": "A Quantitative Model of Bank Merger Dynamics",
+  "publisher": "Federal Reserve Bank of Philadelphia",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-philadelphia",
+  "url": "https://fedinprint.org/item/fedpwp/104232/original",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "6d04a5c85631739b",
   "title": "discover",
   "publisher": "Axis Bank",
@@ -370,6 +454,30 @@
   "date": "2026-12-12",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "b86c88ab64dea73f",
+  "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+  "publisher": "Federal Reserve Bank of San Francisco",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-sanfrancisco",
+  "url": "https://fedinprint.org/item/fedfwp/104240/original",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "2a1dc8d59dfa05fe",
+  "title": "Heterogeneous Beliefs and Optimal Leverage Policy",
+  "publisher": "Federal Reserve Bank of San Francisco",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-sanfrancisco",
+  "url": "https://fedinprint.org/item/fedfwp/104237/original",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
  },
  {
   "id": "367a9f015ddb1789",
@@ -1860,6 +1968,18 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "7e74f1ea36c29223",
+  "title": "Healthy demand growth and improved steel realisations are expected to support profitability in FY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7213",
+  "date": "2026-11-26",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "9668ee90f6318820",
   "title": "Corporate results q2fy27 nov 2026",
   "publisher": "Bank of Baroda",
@@ -2626,6 +2746,18 @@
   "date": "2026-11-19",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "0a3e16cd3245ff3b",
+  "title": "Healthy electricity demand persists in November despite seasonal moderation; spot tariffs soften",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7206",
+  "date": "2026-11-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
  },
  {
   "id": "99629ef642493992",
@@ -6982,6 +7114,18 @@
   "date": "2026-08-28",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "9acaff3e071388b4",
+  "title": "Connecting the Dots: Addressing Community Challenges Together",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-stlouis",
+  "url": "https://fedinprint.org/item/l00101/104243",
+  "date": "2026-08-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-16"
  },
  {
   "id": "7d1a202b91206f9c",
