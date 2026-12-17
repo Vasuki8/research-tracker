@@ -1,5 +1,65 @@
 [
  {
+  "id": "7f70e3a35903f511",
+  "title": "U.S. Labor and International Markets",
+  "publisher": "Bank of America",
+  "series": "Merrill CIO Capital Market Outlook",
+  "category": "us",
+  "source": "merrill-cmo",
+  "url": "https://www.ml.com/capital-market-outlook/capital-market-outlook-dec-14-2026.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "af45e0680ad4b67a",
+  "title": "From Market Developments to Client Solutions: Securities Finance with Citi",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/market-developments-client-solutions-securities-finance",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "7f99ee45cf3623bd",
+  "title": "Citi Mexico Expectations Survey (December 16, 2026)",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-expectations-survey-december-16-2026",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "b48d2ad36e7483af",
+  "title": "China: Steady growth in 2027",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/fixed-income/fixed-income-perspectives/china-steady-growth-in-2027/",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "14d4fa0ca49ef854",
+  "title": "Are municipal bonds attractive for investors?",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/are-municipal-bonds-attractive-for-investors-25kht81j8x/",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
   "id": "26c2bdcbe5088e43",
   "title": "The Hidden Inflation in Homeowners Insurance",
   "publisher": "Federal Reserve Bank of Philadelphia",
@@ -130,6 +190,30 @@
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-16"
+ },
+ {
+  "id": "6e832b209cb1c8fa",
+  "title": "Trends in Fourth District Home Lending: 2018–2025",
+  "publisher": "Federal Reserve Bank of Cleveland",
+  "series": "Economic Commentary and research",
+  "category": "us",
+  "source": "fip-cleveland",
+  "url": "https://fedinprint.org/item/c00034/104261",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6ce5f4fe986ebb57",
+  "title": "Falling fertility means China and Mexico will grow old, quickly",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/d00001/104262",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
  },
  {
   "id": "37a86303e3e5bedc",
@@ -442,6 +526,30 @@
   "date": "2026-12-15",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f5361aa82e982b1c",
+  "title": "The Time-Varying Response of the U.S. Economy to Oil Price Shocks",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/feddwp/104263/original",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "aed5e000978f1d06",
+  "title": "Notes on the Week Ahead, 14 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/notes-on-the-week-ahead/",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
  },
  {
   "id": "208df451eabbc375",
@@ -1872,6 +1980,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d5ede7a0aa5e9d7c",
+  "title": "Should We Be Concerned About Business Cycle Fluctuations in Consumption Inequality? A Contribution to the \"K Shape\" Debate",
+  "publisher": "Federal Reserve Bank of Chicago",
+  "series": "Chicago Fed Letter and research",
+  "category": "us",
+  "source": "fip-chicago",
+  "url": "https://fedinprint.org/item/fedhle/104260",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "6a23b861237f256e",
+  "title": "Is the Economy Growing in a K Shape? Examining Recent Trends in Inequality",
+  "publisher": "Federal Reserve Bank of Chicago",
+  "series": "Chicago Fed Letter and research",
+  "category": "us",
+  "source": "fip-chicago",
+  "url": "https://fedinprint.org/item/fedhle/104259",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
   "id": "504c09dc90ac98e5",
   "title": "Weighted average SGS cut-off rises by 7 bps to 8.07%; spread between 10-year SGS and G-sec yield widens to 76 bps from 71 bps",
   "publisher": "ICRA",
@@ -2938,6 +3070,18 @@
   "date": "2026-11-20",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "d40b878ee31f32ff",
+  "title": "Growth backed by policy; viability hinges on battery costs and execution",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7207",
+  "date": "2026-11-19",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
  },
  {
   "id": "063bfa0dabf70490",
