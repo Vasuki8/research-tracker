@@ -1,5 +1,29 @@
 [
  {
+  "id": "72535618eed56fbf",
+  "title": "Creating Tokenized Money",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Liberty Street Economics",
+  "category": "us",
+  "source": "nyfed-liberty-street",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "a682d48a9365de47",
+  "title": "Banking Analytics: U.S. Bank Employment Continued to Shrink in Q3",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/banking-analytics-us-bank-employment-continued-shrink-q3",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
   "id": "7f70e3a35903f511",
   "title": "U.S. Labor and International Markets",
   "publisher": "Bank of America",
@@ -7,6 +31,18 @@
   "category": "us",
   "source": "merrill-cmo",
   "url": "https://www.ml.com/capital-market-outlook/capital-market-outlook-dec-14-2026.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "338221b85109ccdc",
+  "title": "New year, same me?",
+  "publisher": "Bank of America",
+  "series": "Bank of America Institute",
+  "category": "us",
+  "source": "bofa-institute",
+  "url": "https://institute.bankofamerica.com/economic-insights/2026-resolutions.html",
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-17"
@@ -55,6 +91,18 @@
   "category": "us",
   "source": "jpm-am-market-insights",
   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/are-municipal-bonds-attractive-for-investors-25kht81j8x/",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "c93f6f4245c59272",
+  "title": "AI and the Productivity J-Curve",
+  "publisher": "Federal Reserve Bank of Philadelphia",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-philadelphia",
+  "url": "https://fedinprint.org/item/fedpei/104264",
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-17"
