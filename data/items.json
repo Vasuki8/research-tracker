@@ -1,5 +1,161 @@
 [
  {
+  "id": "b0e6c9fd8f26f1f2",
+  "title": "Wholesale dispatches continued to decline in November 2026 amid subdued demand",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7259",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "0ac629df9aaf4a3f",
+  "title": "What We Are Seeing (WWAS) 1.216",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-216/",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "426898c3eb4022be",
+  "title": "Stablecoins, Tokenized Deposits, or Both?",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Liberty Street Economics",
+  "category": "us",
+  "source": "nyfed-liberty-street",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "ba00289ccf26b477",
+  "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+  "publisher": "Reserve Bank of India",
+  "series": "Reports, surveys and policy (press releases)",
+  "category": "india",
+  "source": "rbi-press-releases",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "43884ea9659ceb5b",
+  "title": "RateView",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/rateview-december-2026.html",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "e59a65624c358ec0",
+  "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+  "publisher": "Reserve Bank of India",
+  "series": "Reports, surveys and policy (press releases)",
+  "category": "india",
+  "source": "rbi-press-releases",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "028401e3f35ef50b",
+  "title": "Festive demand drives retail sales to a record high; wholesale sales moderate on a high base",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7258",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "d5d572e570280556",
+  "title": "Bowman, Opening Remarks",
+  "publisher": "Federal Reserve Board",
+  "series": "Speeches",
+  "category": "us",
+  "source": "fed-board-speeches",
+  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "2cd66baaed2268a4",
+  "title": "AI vs. The Commons",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedrwp/104268/original",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "c27b6671671f8bd9",
+  "title": "Understanding Regional Business Sentiment of Data Center Development",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/r00001/104269",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "e9be40a9ed233a5b",
+  "title": "OTC Markets and Capital Formation",
+  "publisher": "Federal Reserve Bank of Minneapolis",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-minneapolis",
+  "url": "https://fedinprint.org/item/fedmqr/104270",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "5ab74397be4c6fca",
+  "title": "Kotak Securities stock recommendations, 17 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00177_17_12_2026_6ec00affb1.pdf",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "af7086074dbe3a59",
+  "title": "From Household Consequences to Economic Outcomes: Distributional Analysis at the CBO",
+  "publisher": "Federal Reserve Bank of Minneapolis",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-minneapolis",
+  "url": "https://fedinprint.org/item/fedmqr/104271",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
   "id": "49cad3e73195e75a",
   "title": "E95: What's Driving Growth in Industrials?",
   "publisher": "Citi",
@@ -46,6 +202,42 @@
   "date": "2026-12-17",
   "date_precision": "day",
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "61647f899e2998bf",
+  "title": "Kotak Securities stock recommendations, 16 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00176_16_12_2026_e70a231680.pdf",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "dbd69ba73660f676",
+  "title": "Crisil Economy First Cut: Record FPI inflows lift financial conditions",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/fpi-surge-lifts-financial-conditions.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "25360363d166238a",
+  "title": "A tale of two offices",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/integral-iq/en/homepage/what-we-think/all-our-thinking/blog/2026/12/a-tale-of-two-offices.html",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
  },
  {
   "id": "7f70e3a35903f511",
@@ -262,6 +454,18 @@
   "date": "2026-12-16",
   "date_precision": "day",
   "first_seen": "2026-12-16"
+ },
+ {
+  "id": "0b122c467c001334",
+  "title": "Kotak Securities stock recommendations, 15 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00175_15_12_2026_8850d020c0.pdf",
+  "date": "2026-12-15",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
  },
  {
   "id": "6e832b209cb1c8fa",
@@ -598,6 +802,18 @@
   "date": "2026-12-15",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "059f02986d37acfd",
+  "title": "Kotak Securities stock recommendations, 14 Dec 2026",
+  "publisher": "Kotak Securities",
+  "series": "Stock recommendation reports",
+  "category": "india",
+  "source": "kotak-securities",
+  "url": "https://www.kotakneo.com/uploads/Stock_Reco_00174_14_12_2026_c2bba1cb07.pdf",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
  },
  {
   "id": "f5361aa82e982b1c",
