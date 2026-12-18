@@ -1,5 +1,29 @@
 [
  {
+  "id": "49cad3e73195e75a",
+  "title": "E95: What's Driving Growth in Industrials?",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/e95-whats-driving-growth-in-industrials",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "id": "c59884d1c92e228b",
+  "title": "Diverging Safe Havens: What Gold-Dollar Divergence Reveals About Risk (and What It Doesn’t)",
+  "publisher": "Federal Reserve Bank of Kansas City",
+  "series": "Economic Bulletin and research",
+  "category": "us",
+  "source": "fip-kansascity",
+  "url": "https://fedinprint.org/item/fedker/104267",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-18"
+ },
+ {
   "id": "72535618eed56fbf",
   "title": "Creating Tokenized Money",
   "publisher": "Federal Reserve Bank of New York",
