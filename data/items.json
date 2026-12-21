@@ -1,5 +1,65 @@
 [
  {
+  "id": "1fc621a395a5120d",
+  "title": "Weekly Market Recap, 21 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "3550777482365c12",
+  "title": "Gold price correction to exert differential credit pressures on jewellery retailers, depending on hedging practices",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7261",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "fb3108ce8a0b008e",
+  "title": "Four Banks and the Outlook for 2027",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/notes-on-the-week-ahead/four-banks-and-the-outlook-for-2027/",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "d11b891ff767fa8e",
+  "title": "Economic Update, 21 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/economic-update/",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "d9681297b4590f56",
+  "title": "All-India electricity demand growth remains healthy at 7.3%",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7260",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "ddc7749634b5250c",
   "title": "Transmission of repo rate",
   "publisher": "Bank of Baroda",
@@ -10,6 +70,18 @@
   "date": "2026-12-19",
   "date_precision": "day",
   "first_seen": "2026-12-19"
+ },
+ {
+  "id": "03699f2582b6122e",
+  "title": "Aging, Unionization, and the Labor Share",
+  "publisher": "Federal Reserve Bank of Kansas City",
+  "series": "Economic Bulletin and research",
+  "category": "us",
+  "source": "fip-kansascity",
+  "url": "https://fedinprint.org/item/fedkrw/104275/original",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "0129cb566e81417f",
