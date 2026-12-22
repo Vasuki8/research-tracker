@@ -1,5 +1,17 @@
 [
  {
+  "id": "a67f0882a0eb9f65",
+  "title": "Weighted average SGS cut-off rose by 6 bps to 8.03%; spread between 10-year SGS and G-sec (07.21 GS 2036) yield narrowed to 71 bps from 74 bps",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7264",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-22"
+ },
+ {
   "id": "853658b9f3f237f5",
   "title": "Occupancy for Bengaluru office market likely to remain strong at 92.0-92.5% by March 2028",
   "publisher": "ICRA",
@@ -7,6 +19,42 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7262",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "ba576b256e512d7d",
+  "title": "Market access secured, market share to be earned",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7263",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "ab60b53bf8e8a3ff",
+  "title": "FEDS Note: Dealers' Treasury Market Activity and eSLR Rule Modification",
+  "publisher": "Federal Reserve Board",
+  "series": "FEDS Notes",
+  "category": "us",
+  "source": "fed-board-feds-notes",
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "id": "b967a50f861c5e0b",
+  "title": "Banking Analytics: Reciprocal Deposits Surpassed $500 Billion in Q3",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/banking-analytics-reciprocal-deposits-surpassed-$500-billion-q3",
   "date": "2026-12-22",
   "date_precision": "day",
   "first_seen": "2026-12-22"
@@ -82,6 +130,18 @@
   "date": "2026-12-19",
   "date_precision": "day",
   "first_seen": "2026-12-19"
+ },
+ {
+  "id": "8bb4325ab86e5155",
+  "title": "2026: A year in six stories",
+  "publisher": "Bank of America",
+  "series": "Bank of America Institute",
+  "category": "us",
+  "source": "bofa-institute",
+  "url": "https://institute.bankofamerica.com/economic-insights/2026-year-in-review.html",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "first_seen": "2026-12-22"
  },
  {
   "id": "03699f2582b6122e",
