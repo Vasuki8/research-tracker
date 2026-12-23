@@ -1,5 +1,65 @@
 [
  {
+  "id": "9515ea5fc55d765e",
+  "title": "Where Can We Take You? Poland",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/where-can-we-take-you-poland",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "381651bfac1e9fb2",
+  "title": "Markets Edition: 2027 Outlook — A Bumpy Road Higher",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/markets-edition-2027-outlook-a-bumpy-road-higher",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "aaf76bcbcc83aae2",
+  "title": "Investing in the next phase of the AI supercycle",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/alternatives/next-phase-ai-supercycle/",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "ae3a76d5fea98ca4",
+  "title": "Citi México: protégete del fraude en 2027, conoce las señales de alerta y refuerza tu seguridad",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-protect-yourself-fraud-2027-know-warning-signs-boost-security",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "cecec48301ce39ac",
+  "title": "Citi México: prevención del fraude con cheques",
+  "publisher": "Citi",
+  "series": "Citi Insights and Citi GPS",
+  "category": "us",
+  "source": "citi-insights",
+  "url": "https://www.citigroup.com/global/insights/citi-mexico-check-fraud-prevention",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
   "id": "a67f0882a0eb9f65",
   "title": "Weighted average SGS cut-off rose by 6 bps to 8.03%; spread between 10-year SGS and G-sec (07.21 GS 2036) yield narrowed to 71 bps from 74 bps",
   "publisher": "ICRA",
