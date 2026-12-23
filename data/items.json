@@ -1,5 +1,41 @@
 [
  {
+  "id": "723fe06b17bb876b",
+  "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Liberty Street Economics",
+  "category": "us",
+  "source": "nyfed-liberty-street",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "57163a4aab131b9e",
+  "title": "Tariff Refunds: Which Firms Got Them, and How Did They Use Them?",
+  "publisher": "Federal Reserve Bank of Richmond",
+  "series": "Economic Brief and research",
+  "category": "us",
+  "source": "fip-richmond",
+  "url": "https://fedinprint.org/item/fedreb/104277",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "362e45f5c14db809",
+  "title": "Growth in economic activity at 13-month low in November 2026 amid high base; GDP growth likely to cool in Q3 FY2027 relative to Q2",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7265",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
   "id": "9515ea5fc55d765e",
   "title": "Where Can We Take You? Poland",
   "publisher": "Citi",
@@ -7,6 +43,18 @@
   "category": "us",
   "source": "citi-insights",
   "url": "https://www.citigroup.com/global/insights/where-can-we-take-you-poland",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "16850a72b77baf51",
+  "title": "The Labor Market Consequences of an Increased Default Penalty",
+  "publisher": "Federal Reserve Bank of Philadelphia",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-philadelphia",
+  "url": "https://fedinprint.org/item/fedpwp/104279/original",
   "date": "2026-12-22",
   "date_precision": "day",
   "first_seen": "2026-12-23"
@@ -31,6 +79,18 @@
   "category": "us",
   "source": "jpm-am-market-insights",
   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/alternatives/next-phase-ai-supercycle/",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "454d49a02e6ecff6",
+  "title": "For Young Firms, Business Credit Starts at Home",
+  "publisher": "Federal Reserve Bank of Kansas City",
+  "series": "Economic Bulletin and research",
+  "category": "us",
+  "source": "fip-kansascity",
+  "url": "https://fedinprint.org/item/fedkeb/104276",
   "date": "2026-12-22",
   "date_precision": "day",
   "first_seen": "2026-12-23"
@@ -454,6 +514,18 @@
   "date": "2026-12-17",
   "date_precision": "day",
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "a74bf9f4eb424fae",
+  "title": "AI and the Economy: What Do People Expect?",
+  "publisher": "Federal Reserve Bank of Boston",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-boston",
+  "url": "https://fedinprint.org/item/fedbcq/104278",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
  },
  {
   "id": "bc63ab76869c3f7b",
@@ -2530,6 +2602,30 @@
   "date": "2026-12-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "f118489b8fa4c14b",
+  "title": "Unequal Multipliers: Income Inequality and Government Spending",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-newyork",
+  "url": "https://fedinprint.org/item/fednsr/104281",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
+ },
+ {
+  "id": "46c02fe627fd0ef8",
+  "title": "Credit Risk to NBFIs, Liquidity Risk to Banks: A Conceptual Framework",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-newyork",
+  "url": "https://fedinprint.org/item/fednsr/104280",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-23"
  },
  {
   "id": "d5ede7a0aa5e9d7c",
