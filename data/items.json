@@ -1,5 +1,65 @@
 [
  {
+  "id": "e9a8b090611d1b16",
+  "title": "GCCs to drive 45-50% of office absorption in FY2028",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7268",
+  "date": "2026-12-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "f6cf778b2d4f76a0",
+  "title": "What’s Next for Inflation?",
+  "publisher": "Bank of America",
+  "series": "Merrill CIO Capital Market Outlook",
+  "category": "us",
+  "source": "merrill-cmo",
+  "url": "https://www.ml.com/capital-market-outlook/capital-market-outlook-dec-21-2026.html",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ba2ef26489319369",
+  "title": "Investor Restrictions in Foreclosure Auctions",
+  "publisher": "Federal Reserve Bank of Philadelphia",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-philadelphia",
+  "url": "https://fedinprint.org/item/fedpwp/104282/original",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "058ffd9a247b2ac2",
+  "title": "Global Asset Allocation Views 1Q 2027",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/asset-class-views/asset-allocation/",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "90e549d4cf3f4774",
+  "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+  "publisher": "Federal Reserve Board",
+  "series": "FEDS Notes",
+  "category": "us",
+  "source": "fed-board-feds-notes",
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
   "id": "723fe06b17bb876b",
   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
   "publisher": "Federal Reserve Bank of New York",
@@ -2602,6 +2662,18 @@
   "date": "2026-12-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "2fe9ddbfdebe0421",
+  "title": "New York Fed Speeches and Financial Markets",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-newyork",
+  "url": "https://fedinprint.org/item/fednsr/104283",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
  },
  {
   "id": "f118489b8fa4c14b",
