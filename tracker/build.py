@@ -44,6 +44,7 @@ def build(sources_path: Path, data_dir: Path, web_dir: Path, out: Path, now: dat
             "last_new": st.get("last_new"),
             "items": sum(1 for it in public_items if it.get("source") == s["id"]),
             "note": s.get("note", ""),
+            "region_block": bool(s.get("region_block")),
         })
 
     if out.exists():

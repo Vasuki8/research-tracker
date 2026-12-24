@@ -15,7 +15,7 @@ class Build(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp())
         (tmp / "data").mkdir()
         sources = {"sources": [
-            {"id": "a", "publisher": "A", "series": "S", "category": "us", "type": "feed", "url": "https://a/feed", "note": "n"},
+            {"id": "a", "publisher": "A", "series": "S", "category": "us", "type": "feed", "url": "https://a/feed", "note": "n", "region_block": True},
             {"id": "b", "publisher": "B", "category": "india", "type": "feed", "url": "https://b/feed", "enabled": False},
         ]}
         (tmp / "sources.json").write_text(json.dumps(sources))
@@ -39,6 +39,8 @@ class Build(unittest.TestCase):
         self.assertEqual(srcs["a"]["state"], "ok")
         self.assertEqual(srcs["a"]["items"], 1)
         self.assertEqual(srcs["b"]["state"], "disabled")
+        self.assertIs(srcs["a"]["region_block"], True)
+        self.assertIs(srcs["b"]["region_block"], False)
         self.assertNotIn("ignored", json.dumps(srcs))
         shutil.rmtree(tmp)
 

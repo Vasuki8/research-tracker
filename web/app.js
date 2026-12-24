@@ -58,6 +58,15 @@
     try { const p = new URL(u); return p.protocol === "https:" || p.protocol === "http:" ? p.href : null; } catch (e) { return null; }
   }
 
+  // A Google News search for coverage of a report, for sites that refuse visitors from some regions. Uses the title
+  // up to its first semicolon, as ICRA's titles often join several findings, and drops a word cut off by "...".
+  function newsUrl(it) {
+    const title = it.title.split(";")[0].replace(/\S*(\.{3}|…)\s*$/, "").trim();
+    const p = new URLSearchParams({ q: it.publisher + " " + title });
+    if (it.category !== "us") { p.set("hl", "en-IN"); p.set("gl", "IN"); p.set("ceid", "IN:en"); }
+    return "https://news.google.com/search?" + p;
+  }
+
   function el(tag, attrs, children) {
     const n = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs || {})) {
@@ -68,7 +77,7 @@
   }
 
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { filterItems, listDate, isoDaysAgo, fmtDate };
+    module.exports = { filterItems, listDate, isoDaysAgo, fmtDate, newsUrl };
     return;
   }
 
@@ -119,6 +128,7 @@
     const ol = $("items");
     ol.textContent = "";
     const frag = document.createDocumentFragment();
+    const regionBlocked = new Set(state.sources.filter((s) => s.region_block).map((s) => s.id));
     for (const it of list.slice(0, 500)) {
       const href = safeUrl(it.url);
       const d = listDate(it);
@@ -131,7 +141,11 @@
         el("span", { class: "badge " + it.category, text: SHORT[it.category] || it.category }),
         document.createTextNode(it.publisher + (it.series ? " · " + it.series : "")),
       ]);
-      frag.append(el("li", {}, [when, el("div", {}, [title, by])]));
+      const access = regionBlocked.has(it.source) ? el("div", { class: "access" }, [
+        el("span", { class: "region", text: "May be blocked in your region" }),
+        el("a", { href: newsUrl(it), target: "_blank", rel: "noopener noreferrer", "aria-label": "Search news coverage: " + it.title, text: "Search news coverage" }),
+      ]) : null;
+      frag.append(el("li", {}, [when, el("div", {}, [title, by, access])]));
     }
     ol.append(frag);
     const shown = Math.min(list.length, 500);

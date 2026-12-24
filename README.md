@@ -33,7 +33,8 @@ Add an entry to `sources.json` with `id`, `publisher`, `series`, `category` (`us
 (`feed`, `sitemap`, `links`), `url` and, for sitemaps and listings, a `pattern` regex. Add a sample link to
 `tests/test_sources.py`. Options: `title_include`/`title_exclude`, `max_items`, `max_age_days`, `ignore_lastmod`,
 `title_strip`, `title_regex`, `title_template`, `title_prefix`, `scan: "text"` (links kept in page scripts),
-`enabled: false`.
+`region_block: true` (the publisher's site refuses visitors from some regions: its reports get a label and a
+news search link), `enabled: false`.
 
 ## Hosting
 
