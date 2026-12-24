@@ -1,5 +1,29 @@
 [
  {
+  "id": "416536ad3adcaada",
+  "title": "The Eighth District Labor Market: A Snapshot",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/eighth-district-labor-market-snapshot",
+  "date": "2026-12-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "63cf54d4b52abc93",
+  "title": "RBI Bulletin – December 2026",
+  "publisher": "Reserve Bank of India",
+  "series": "Reports, surveys and policy (press releases)",
+  "category": "india",
+  "source": "rbi-press-releases",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+  "date": "2026-12-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
   "id": "e9a8b090611d1b16",
   "title": "GCCs to drive 45-50% of office absorption in FY2028",
   "publisher": "ICRA",
@@ -7,6 +31,30 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7268",
+  "date": "2026-12-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "817684baa6518ef3",
+  "title": "Domestic air passenger traffic declined by 8.7% YoY in November 2026",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7266",
+  "date": "2026-12-24",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "8126c7ae09535398",
+  "title": "Balancing bankability and NHAI's fiscal burden: The toll-cum-annuity model",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7267",
   "date": "2026-12-24",
   "date_precision": "day",
   "first_seen": "2026-12-24"
@@ -2671,6 +2719,18 @@
   "category": "us",
   "source": "fip-newyork",
   "url": "https://fedinprint.org/item/fednsr/104283",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "104fe8a933632fff",
+  "title": "Closing the Border: The Impact of U.S. Migration and Trade Policy",
+  "publisher": "Federal Reserve Bank of New York",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-newyork",
+  "url": "https://fedinprint.org/item/fednsr/104284",
   "date": "2026-12-01",
   "date_precision": "day",
   "first_seen": "2026-12-24"
