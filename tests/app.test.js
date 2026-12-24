@@ -28,10 +28,11 @@ assert.strictEqual(ids(filterItems(items, { period: "all", q: "feds notes" }, to
 assert.strictEqual(ids(filterItems(items, { period: "custom", from: "2026-12-10", to: "2026-12-12" }, today)), "3,2");
 assert.strictEqual(ids(filterItems(items, { period: "custom", from: "2026-09-01", to: "2026-09-01" }, today)), "5");
 
-// News search: publisher plus the title's first finding, in Google News' India edition for Indian publishers.
+// News search: publisher plus the first key words of the title, in Google News' India edition for Indian publishers.
 const news = (it) => new URL(newsUrl(it)).searchParams;
 const icra = { publisher: "ICRA", category: "india" };
-assert.strictEqual(news({ ...icra, title: "SGS cut-off rose by 6 bps to 8.03%; spread narrowed" }).get("q"), "ICRA SGS cut-off rose by 6 bps to 8.03%");
+assert.strictEqual(news({ ...icra, title: "GCCs to drive 45-50% of office absorption in FY2028" }).get("q"), "ICRA GCCs drive office absorption");
+assert.strictEqual(news({ ...icra, title: "Yields eased; spread narrowed" }).get("q"), "ICRA Yields eased");
 assert.strictEqual(news({ ...icra, title: "Policy impetus accelerating i..." }).get("q"), "ICRA Policy impetus accelerating");
 assert.strictEqual(news({ ...icra, title: "India’s R&D #1" }).get("q"), "ICRA India’s R&D #1");
 assert.strictEqual(news({ ...icra, title: "T" }).get("ceid"), "IN:en");

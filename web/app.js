@@ -58,11 +58,15 @@
     try { const p = new URL(u); return p.protocol === "https:" || p.protocol === "http:" ? p.href : null; } catch (e) { return null; }
   }
 
-  // A Google News search for coverage of a report, for sites that refuse visitors from some regions. Uses the title
-  // up to its first semicolon, as ICRA's titles often join several findings, and drops a word cut off by "...".
+  // A Google News search for coverage of a report, for sites that refuse visitors from some regions. A whole title
+  // tends to find nothing, so this uses the publisher and the first five key words of the title's first finding,
+  // leaving out filler words, figures, financial years and a word cut off by "...".
+  const FILLER = new Set(("a an the and or of in on at to by for from with amid as is are be its it than into likely expected projected " +
+    "could may will remain remains continue continued").split(" "));
   function newsUrl(it) {
-    const title = it.title.split(";")[0].replace(/\S*(\.{3}|…)\s*$/, "").trim();
-    const p = new URLSearchParams({ q: it.publisher + " " + title });
+    const words = it.title.split(";")[0].replace(/\S*(\.{3}|…)\s*$/, "").split(/[\s,:()]+/)
+      .filter((w) => w && !FILLER.has(w.toLowerCase()) && !/^([~\d]|FY\d|[HQ]\d$)/i.test(w));
+    const p = new URLSearchParams({ q: [it.publisher, ...words.slice(0, 5)].join(" ") });
     if (it.category !== "us") { p.set("hl", "en-IN"); p.set("gl", "IN"); p.set("ceid", "IN:en"); }
     return "https://news.google.com/search?" + p;
   }
