@@ -3120,6 +3120,30 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "d51f0469c19b56e1",
+  "title": "Wholesale volume growth forecast for FY2027 revised upwards to 8-10% from the earlier 4-6%",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7224",
+  "date": "2026-11-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-27"
+ },
+ {
+  "id": "8d0d50ee76b73ddc",
+  "title": "Consumption growth stayed healthy in Q2 FY2027; rising inflation, sub par monsoon, and strong base of GST cuts set to weigh on H2 print",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7223",
+  "date": "2026-11-27",
+  "date_precision": "day",
+  "first_seen": "2026-12-27"
+ },
+ {
   "id": "1ea03cdf3b14e380",
   "title": "Favourable festive sentiment powers wholesale vehicle dispatches",
   "publisher": "ICRA",
