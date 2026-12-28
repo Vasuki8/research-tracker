@@ -1,5 +1,53 @@
 [
  {
+  "id": "34bee29fcfa82ba4",
+  "title": "Weekly Market Recap, 28 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "eaa7bde911577d3f",
+  "title": "Statistical Tables relating to Banks in India: 2025-26",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24316",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "6ab1a1df0e09333b",
+  "title": "Report on Trend and Progress of Banking in India 2025-26",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24317",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "a2fd51ec3cdc2088",
+  "title": "IIP growth decelerated sharply to 2.8% in November 2026 dampened by an adverse base; Oct-Nov performance stronger than Q2 FY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7270",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": "c1835f2856a969a1",
   "title": "Festive momentum continues in November 2026; price hike impact a key monitorable",
   "publisher": "ICRA",
@@ -7,6 +55,30 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7269",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "d3f5ab9cae71364c",
+  "title": "Economic Update, 28 Dec 2026",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/economic-update/",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-28"
+ },
+ {
+  "id": "a4dc1bef4d085060",
+  "title": "Banking Analytics: An Overview of U.S. Banks’ Q3 Performance",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/banking-analytics-overview-us-banks-q3-performance",
   "date": "2026-12-28",
   "date_precision": "day",
   "first_seen": "2026-12-28"
