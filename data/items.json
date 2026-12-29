@@ -1,5 +1,17 @@
 [
  {
+  "id": "a24eb056cc3b4dee",
+  "title": "Weighted average SGS cut-off rose by 4 bps to 8.07%; 21 bps inter-state spread emerged in 5-year paper",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7279",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
   "id": "e077338eec381d63",
   "title": "Wedding season and year-end travel to keep the demand stable",
   "publisher": "ICRA",
@@ -36,6 +48,18 @@
   "first_seen": "2026-12-29"
  },
  {
+  "id": "d5c979436b2b154c",
+  "title": "Removal of cap on duty-free raw sugar imports expected to ease domestic supply pressures amid lower production outlook in SY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7278",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
   "id": "7867547b069e6398",
   "title": "Positive outlook for base metal entities, underpinned by firm metal prices and healthy demand",
   "publisher": "ICRA",
@@ -45,6 +69,18 @@
   "url": "https://www.icra.in/Research/ViewResearchReport/7275",
   "date": "2026-12-29",
   "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "c8ebbbc1db672c89",
+  "title": "Monthly chartbook dec 26",
+  "publisher": "Bank of Baroda",
+  "series": "Economic research: monthly",
+  "category": "india",
+  "source": "bob-monthly",
+  "url": "https://bankofbaroda.bank.in/-/media/project/bob/countrywebsites/india/economic-scenario/monthly/2026/monthly-chartbook-dec-26-29-19.pdf",
+  "date": null,
+  "date_precision": "",
   "first_seen": "2026-12-29"
  },
  {
@@ -67,6 +103,54 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7271",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "68bc60cf0ea218c9",
+  "title": "Demand momentum sustains; growth likely to temper in H2 FY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7277",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "98fa519acf237283",
+  "title": "Deepwater exploration set for Rs. 84,084-crore push to reduce risks; investor response a key monitorable",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7280",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "e648c158fc789234",
+  "title": "Crisil Economy First Cut: IIP growth softens",
+  "publisher": "CRISIL",
+  "series": "Reports and insights",
+  "category": "india",
+  "source": "crisil-insights",
+  "url": "https://www.crisil.com/content/intelligence/en/homepage/what-we-think/all-our-thinking/reports/2026/12/iip-growth-softens.html",
+  "date": "2026-12-29",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "d3a27a3c27925abc",
+  "title": "Beyond Fed Expectations: What Drives Treasury Yields?",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/what-drives-treasury-yields",
   "date": "2026-12-29",
   "date_precision": "day",
   "first_seen": "2026-12-29"
@@ -684,6 +768,18 @@
   "first_seen": "2026-12-18"
  },
  {
+  "id": "540bab06cce9dc97",
+  "title": "Central Bank Communication: New Data and Stylized Facts from a Century of Fed Speeches",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-stlouis",
+  "url": "https://fedinprint.org/item/fedlrv/104299",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
+ },
+ {
   "id": "c27b6671671f8bd9",
   "title": "Understanding Regional Business Sentiment of Data Center Development",
   "publisher": "Federal Reserve Bank of Richmond",
@@ -778,6 +874,18 @@
   "date": "2026-12-17",
   "date_precision": "day",
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "563f89bdb9251b11",
+  "title": "Demand and Supply Factors That Affect U.S. Treasury Yields",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "Staff research",
+  "category": "us",
+  "source": "fip-stlouis",
+  "url": "https://fedinprint.org/item/l00100/104293",
+  "date": "2026-12-16",
+  "date_precision": "day",
+  "first_seen": "2026-12-29"
  },
  {
   "id": "a74bf9f4eb424fae",
