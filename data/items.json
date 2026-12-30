@@ -1,5 +1,65 @@
 [
  {
+  "id": "363f44815c0eea92",
+  "title": "RE capacity additions could moderate amid transmission bottlenecks and slowing bidding activity, even as BESS deployment gains momentum",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7285",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "4ceaa39b76603323",
+  "title": "OE-led demand and price hikes drive healthy revenue growth in FY2027; input cost pressure weigh on margins",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7286",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "a47520ad3e4e6e3b",
+  "title": "Higher fertiliser subsidy allocation likely in FY2027 amid elevated raw material prices",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7283",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "6ebfc451e176119d",
+  "title": "Growth and profitability likely to improve in FY2027; asset quality remains monitorable",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7282",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "87cc416b06d27e67",
+  "title": "Gold loans drove retail credit growth; tighter liquidity and rising interest rates likely to weigh on overall credit growth rates",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7284",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "a24eb056cc3b4dee",
   "title": "Weighted average SGS cut-off rose by 4 bps to 8.07%; 21 bps inter-state spread emerged in 5-year paper",
   "publisher": "ICRA",
@@ -300,6 +360,18 @@
   "first_seen": "2026-12-24"
  },
  {
+  "id": "316de5cdc5fb3507",
+  "title": "Technology Complementarities and Subsidy Policy: Evidence from Electric Vehicle and Solar Panel Adoption",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/feddwp/104308/original",
+  "date": "2026-12-23",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "f6cf778b2d4f76a0",
   "title": "What’s Next for Inflation?",
   "publisher": "Bank of America",
@@ -382,6 +454,18 @@
   "date": "2026-12-23",
   "date_precision": "day",
   "first_seen": "2026-12-23"
+ },
+ {
+  "id": "8591861712c3e273",
+  "title": "Consumption gap narrows; capital gains, not wages fuel spending",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/d00001/104309",
+  "date": "2026-12-22",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
  },
  {
   "id": "9515ea5fc55d765e",
@@ -526,6 +610,30 @@
   "date": "2026-12-22",
   "date_precision": "day",
   "first_seen": "2026-12-22"
+ },
+ {
+  "id": "a769ab2f7559397c",
+  "title": "How Fluid Is the U.S. Labor Market? Reconstructing Worker Flows, 1978–2026",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/feddwp/104306/original",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "4062c5f81efcc1ba",
+  "title": "Do Electric Vehicle Subsidies Reduce Gasoline Consumption?",
+  "publisher": "Federal Reserve Bank of Dallas",
+  "series": "Research",
+  "category": "us",
+  "source": "fip-dallas",
+  "url": "https://fedinprint.org/item/feddwp/104307/original",
+  "date": "2026-12-21",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
  },
  {
   "id": "1fc621a395a5120d",
@@ -766,6 +874,18 @@
   "date": "2026-12-18",
   "date_precision": "day",
   "first_seen": "2026-12-18"
+ },
+ {
+  "id": "3adf032c65d5052a",
+  "title": "Fueling Inflation Risks: An Oil Shortage Scenario",
+  "publisher": "Federal Reserve Bank of Cleveland",
+  "series": "Economic Commentary and research",
+  "category": "us",
+  "source": "fip-cleveland",
+  "url": "https://fedinprint.org/item/fedcwq/104303/original",
+  "date": "2026-12-17",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
  },
  {
   "id": "540bab06cce9dc97",
@@ -2974,6 +3094,42 @@
   "date": "2026-12-02",
   "date_precision": "day",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "41f1d7175f67471b",
+  "title": "What's Missed When We Measure Childcare Problems Broadly: Invisible Adaptations and Hidden Burdens",
+  "publisher": "Federal Reserve Bank of Chicago",
+  "series": "Chicago Fed Letter and research",
+  "category": "us",
+  "source": "fip-chicago",
+  "url": "https://fedinprint.org/item/fedhle/104300",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "f18ee154e22c044a",
+  "title": "Digital Interconnectedness: Technology Third-Party Service Providers in the Central Clearing Ecosystem as a Source of Systemic Operational Risk",
+  "publisher": "Federal Reserve Bank of Chicago",
+  "series": "Chicago Fed Letter and research",
+  "category": "us",
+  "source": "fip-chicago",
+  "url": "https://fedinprint.org/item/fedhwp/104302/original",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "6935de2621cd43be",
+  "title": "Consumption Smoothing in Retirement: Evidence from a Targeted Social Security Expansion",
+  "publisher": "Federal Reserve Bank of Chicago",
+  "series": "Chicago Fed Letter and research",
+  "category": "us",
+  "source": "fip-chicago",
+  "url": "https://fedinprint.org/item/fedhwp/104301/original",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
  },
  {
   "id": "2fe9ddbfdebe0421",
