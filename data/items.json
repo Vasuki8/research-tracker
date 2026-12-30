@@ -12,6 +12,18 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "fec06db457376cdd",
+  "title": "RBI releases the Financial Stability Report, December 2026",
+  "publisher": "Reserve Bank of India",
+  "series": "Reports, surveys and policy (press releases)",
+  "category": "india",
+  "source": "rbi-press-releases",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "4ceaa39b76603323",
   "title": "OE-led demand and price hikes drive healthy revenue growth in FY2027; input cost pressure weigh on margins",
   "publisher": "ICRA",
@@ -55,6 +67,42 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7284",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "f9467219876cd030",
+  "title": "Gas consumption to decline marginally in FY2027; significant shift in LNG sourcing mix in H1 FY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7288",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "b8ddec6520cb153a",
+  "title": "FEDS Note: From steady buyers to amplifiers: Long-term investors and sovereign-bond stress",
+  "publisher": "Federal Reserve Board",
+  "series": "FEDS Notes",
+  "category": "us",
+  "source": "fed-board-feds-notes",
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+  "date": "2026-12-30",
+  "date_precision": "day",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ce5248f9d51b662d",
+  "title": "Demand moderates on a high base; weak monsoon conditions cloud outlook",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7287",
   "date": "2026-12-30",
   "date_precision": "day",
   "first_seen": "2026-12-30"
