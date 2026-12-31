@@ -1,5 +1,29 @@
 [
  {
+  "id": "6b85a676b6509b75",
+  "title": "Which Country Has a Heavier Debt Burden: Japan or the U.S.?",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "series": "On the Economy",
+  "category": "us",
+  "source": "stlfed-on-the-economy",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/which-country-has-heavier-debt-burden-japan-us",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "a28fe5f1c6371b2c",
+  "title": "Review of Ways and Means Advances to State Governments",
+  "publisher": "Reserve Bank of India",
+  "series": "Reports, surveys and policy (press releases)",
+  "category": "india",
+  "source": "rbi-press-releases",
+  "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
   "id": "3c55f6f92355b1b5",
   "title": "Report on MBS Pool Performance till September 2026",
   "publisher": "ICRA",
@@ -36,6 +60,66 @@
   "first_seen": "2026-12-31"
  },
  {
+  "id": "9697aaa1037639eb",
+  "title": "Performance remains resilient despite interim frictions",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7299",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "94b62397b4ed7a5c",
+  "title": "ICRA projects fiscal deficit at 4.4-4.5% of GDP in FY2027, slightly higher than target of 4.3%",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7298",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "48d7ec14c7fed1d9",
+  "title": "Growth in other geographies offsets US market pressures",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7296",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "e9250c2b15d9e377",
+  "title": "Firmer realisations lift revenues and earnings across paper and packaging segments in FY2027",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7297",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "a59c193a9724a4b9",
+  "title": "Festive tailwinds drive growth; high base to weigh on near-term expansion",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7295",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
   "id": "cf2a80561cfd792a",
   "title": "Credit profiles to remain healthy despite continued bed additions and acquisitions",
   "publisher": "ICRA",
@@ -43,6 +127,30 @@
   "category": "india",
   "source": "icra-research",
   "url": "https://www.icra.in/Research/ViewResearchReport/7289",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "e2571740eecb81a2",
+  "title": "Cement volumes likely to grow by 6-7% in FY2028",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7293",
+  "date": "2026-12-31",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "id": "3f2e1e7ec0decf26",
+  "title": "ABS Pools Rated by ICRA: Report on Performance until September 2026",
+  "publisher": "ICRA",
+  "series": "Research reports",
+  "category": "india",
+  "source": "icra-research",
+  "url": "https://www.icra.in/Research/ViewResearchReport/7294",
   "date": "2026-12-31",
   "date_precision": "day",
   "first_seen": "2026-12-31"
@@ -310,6 +418,18 @@
   "date": "2026-12-29",
   "date_precision": "day",
   "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ee72df94bcef5792",
+  "title": "Report on Trend and Progress of Banking in India 2025-26 ( Revised )",
+  "publisher": "Reserve Bank of India",
+  "series": "Publications",
+  "category": "india",
+  "source": "rbi-publications",
+  "url": "http://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24317",
+  "date": "2026-12-28",
+  "date_precision": "day",
+  "first_seen": "2026-12-31"
  },
  {
   "id": "34bee29fcfa82ba4",
