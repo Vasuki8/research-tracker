@@ -1,5 +1,17 @@
 [
  {
+  "id": "91853a77087b5b4a",
+  "title": "What We Are Seeing (WWAS) 1.217",
+  "publisher": "Abakkus Asset Manager",
+  "series": "Market outlook and What We Are Seeing",
+  "category": "india_pms",
+  "source": "abakkus-insights",
+  "url": "https://insights.abakkusinvest.com/what-we-are-seeing-wwas-1-217/",
+  "date": "2027-01-01",
+  "date_precision": "day",
+  "first_seen": "2027-01-01"
+ },
+ {
   "id": "ee9006e8e1b4e6ae",
   "title": "Monthly market outlook january 2027",
   "publisher": "Motilal Oswal Mutual Fund",
@@ -9,6 +21,18 @@
   "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-january-2027-by-prateek-agrawal",
   "date": "2027-01-01",
   "date_precision": "month",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "f60d568530cd9d9c",
+  "title": "2027 - Year of global headwinds and staying disciplined",
+  "publisher": "Carnelian Capital",
+  "series": "Letters to investors",
+  "category": "india_pms",
+  "source": "carnelian-letters",
+  "url": "https://carneliancapital.co.in/letters-to-investors/2027-year-of-global-headwinds-and-staying-disciplined",
+  "date": "2027-01-01",
+  "date_precision": "day",
   "first_seen": "2027-01-01"
  },
  {
