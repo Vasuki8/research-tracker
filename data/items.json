@@ -1,5 +1,17 @@
 [
  {
+  "id": "ee9006e8e1b4e6ae",
+  "title": "Monthly market outlook january 2027",
+  "publisher": "Motilal Oswal Mutual Fund",
+  "series": "Monthly Market Outlook",
+  "category": "india_mf",
+  "source": "motilal-mf-outlook",
+  "url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-january-2027-by-prateek-agrawal",
+  "date": "2027-01-01",
+  "date_precision": "month",
+  "first_seen": "2027-01-01"
+ },
+ {
   "id": "6b85a676b6509b75",
   "title": "Which Country Has a Heavier Debt Burden: Japan or the U.S.?",
   "publisher": "Federal Reserve Bank of St. Louis",
