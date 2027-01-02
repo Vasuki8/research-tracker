@@ -1,5 +1,17 @@
 [
  {
+  "id": "461b2657445cec08",
+  "title": "Economic & Market Update",
+  "publisher": "J.P. Morgan Asset Management",
+  "series": "Market Insights",
+  "category": "us",
+  "source": "jpm-am-market-insights",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/economic-and-market-update/",
+  "date": "2027-01-01",
+  "date_precision": "day",
+  "first_seen": "2027-01-02"
+ },
+ {
   "id": "91853a77087b5b4a",
   "title": "What We Are Seeing (WWAS) 1.217",
   "publisher": "Abakkus Asset Manager",
